@@ -165,3 +165,8 @@ a.special-button{text-decoration:none;color:var(--ink)}
 .stand-link{font-family:var(--ui);font-weight:750;font-size:15px;color:inherit;text-decoration:none}
 .stand-link:hover{color:var(--blue)}
 .cover .stand-tab+.halftone+.cover-strap{margin-top:16px}
+
+/* Ways into the day-by-day guide (map.html) */
+.guide-tab{position:absolute;top:calc(1.2% + env(safe-area-inset-top,0px));right:3%;z-index:30;font-family:var(--ui);font-variation-settings:'wdth' 80,'wght' 850;font-size:max(12px,3cqw);letter-spacing:.5px;background:var(--red);color:var(--paper);padding:4px 8px 3px;text-decoration:none;transform:rotate(2deg)}
+.contents-extras a.guide-link{flex:1 1 100%;order:-1;background:var(--red);color:var(--paper);font-size:max(14px,3.6cqw);padding:10px 8px}
+.sheet-links .guide-stamp{background:var(--red);color:var(--paper);border-color:var(--red)}
