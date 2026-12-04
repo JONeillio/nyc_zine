@@ -8,19 +8,19 @@ const STORY={
   {note:'One of the oldest bars in the city. Proper old school.',x:3,y:82,w:44,r:-1.5,kind:'hand'},
   {note:'Land 2pm. Dinner nearby, nothing long.',x:52,y:84,w:46,r:1.5,kind:'sticker'}]},
  mon:{kicker:'BUSHWICK TO BAYSIDE',tile:'Bushwick & the candles',cover:'bushwick',line:'Murals, a tavern from 1829, Colombian candles. A and V at 8.',pieces:[
-  {img:'bushwick',x:0,y:0,w:64,h:33,r:-1.5,kind:'border',stop:0,time:'9 AM',label:'Bushwick walls',lp:'right'},
-  {note:'Neir’s Tavern. Since 1829. Goodfellas. Opens at 2.',x:62,y:3,w:37,r:2,kind:'sticker'},
-  {note:'Rudy’s bakery in Ridgewood, since 1934.',x:2,y:36,w:42,r:-1.5,kind:'hand'},
-  {note:'Jackson Heights on foot. Dumplings first, then Colombian bakeries.',x:47,y:37,w:51,r:1.5,kind:'handl'},
-  {note:'5:25 · La Noche de las Velitas<small>34th Ave, 93rd–94th. Candles, hot chocolate. Free.</small>',x:3,y:50,w:94,r:-1,kind:'ticket'},
-  {note:'Sideshow and Terraza 7 are optional. Drop them if the trains fight you.',x:3,y:65,w:56,r:1,kind:'sticker'},
-  {note:'8 PM · A and V at One Station Plaza<small>Leave Jackson Heights by 6:25. The 7, then the LIRR.</small>',x:3,y:82,w:94,r:-1,kind:'ticket'}]},
+  {img:'bushwick',x:0,y:0,w:62,h:30,r:-1.5,kind:'border',stop:0,time:'9 AM',label:'Bushwick walls',lp:'right'},
+  {img:'neirs',x:63,y:2,w:36,h:27,r:2.5,kind:'border tape',stop:3,time:'2 PM',label:'Neir’s, 1829',lp:'blue'},
+  {img:'ridgewood',x:1,y:32,w:45,h:22,r:-2,kind:'border',stop:1,time:'11 AM',label:'Ridgewood',lp:'right'},
+  {img:'jhfood',x:49,y:33,w:50,h:23,r:1.5,kind:'border tape',stop:4,time:'3:40',label:'Jackson Heights',lp:'blue'},
+  {note:'5:25 · La Noche de las Velitas<small>34th Ave, 93rd–94th. Candles, hot chocolate. Free.</small>',x:3,y:59,w:94,r:-1,kind:'ticket'},
+  {note:'Sideshow and Terraza 7 are optional. Drop them if the trains fight you.',x:3,y:72,w:60,r:1,kind:'sticker'},
+  {note:'8 PM · A and V at One Station Plaza<small>Leave Jackson Heights by 6:25. The 7, then the LIRR.</small>',x:3,y:85,w:94,r:-1,kind:'ticket'}]},
  tue:{kicker:'LIVE MUSIC',tile:'Bagels, bluegrass, jazz',cover:'washsq',line:'Bagels and records by day. Bluegrass, then a jazz jam.',pieces:[
-  {img:'washsq',x:0,y:0,w:100,h:42,kind:'cut',stop:7,time:'6 PM',label:'Washington Square',lp:'big'},
-  {note:'9 AM · Russ & Daughters, since 1914. Smoked salmon bagel.',x:2,y:44,w:46,r:-1.5,kind:'sticker'},
-  {note:'Records, punk and zines: Limited to One, Generation, Village Works.',x:51,y:45,w:47,r:1.5,kind:'handl'},
-  {note:'4 PM · Wild Horses. Cosmic country on the Bowery.',x:2,y:60,w:46,r:-1,kind:'hand'},
-  {note:'Tree lighting at 6, if it’s on. Check the page first.',x:52,y:61,w:46,r:1.5,kind:'sticker'},
+  {img:'washsq',x:0,y:0,w:100,h:33,kind:'cut',stop:7,time:'6 PM',label:'Washington Square',lp:'big'},
+  {img:'russ',x:1,y:34,w:47,h:22,r:-2,kind:'border',stop:0,time:'9 AM',label:'Russ & Daughters',lp:'right'},
+  {img:'bowery',x:52,y:35,w:46,h:21,r:2,kind:'border tape',stop:6,time:'4 PM',label:'Wild Horses',lp:'blue'},
+  {note:'Records, punk and zines: Limited to One, Generation, Village Works.',x:2,y:59,w:46,r:-1,kind:'handl'},
+  {note:'Tree lighting at 6, if it’s on. Check the page first.',x:52,y:60,w:46,r:1.5,kind:'sticker'},
   {note:'8 PM · Lucinda’s<small>Live bluegrass, Avenue A. Check the door.</small>',x:3,y:75,w:94,r:-1,kind:'ticket'},
   {note:'Late · Mona’s hot-jazz jam. Band 9, jam from 10:30.',x:3,y:89,w:94,r:1,kind:'handl'}]},
  wed:{kicker:'DAY OFF',tile:'Junk, dancing & a quiet beer',cover:'burp',line:'An antiques barn, a street-dance Nutcracker, a very quiet beer.',pieces:[
@@ -33,9 +33,9 @@ const STORY={
   {note:'Monk murals, Belgian beer, everyone whispering.',x:52,y:90,w:46,r:1,kind:'hand'}]},
  thu:{kicker:'BROOKLYN',tile:'Old trains & dive bars',cover:'transit',line:'Old trains, a metal bar, Williamsburg at night.',pieces:[
   {img:'transit',x:0,y:0,w:100,h:34,kind:'cut',stop:1,time:'10:30 AM',label:'Transit Museum',lp:'big'},
-  {note:'Start with the Promenade and a coffee. Skyline first.',x:2,y:36,w:44,r:-2,kind:'hand'},
+  {img:'promenade',x:1,y:35,w:47,h:17,r:-2,kind:'border',stop:0,time:'8:30',label:'The Promenade',lp:'right'},
   {note:'Then Sahadi’s on Atlantic Ave, and the Gowanus artists’ market.',x:50,y:37,w:48,r:2,kind:'sticker'},
-  {note:'2 PM · Lucky 13 Saloon<small>Metal dive on Sackett St. Ring ahead about afternoon entry.</small>',x:3,y:52,w:94,r:-1,kind:'ticket'},
+  {note:'2 PM · Lucky 13 Saloon<small>Metal dive on Sackett St. Ring ahead about afternoon entry.</small>',x:3,y:54,w:94,r:-1,kind:'ticket'},
   {img:'reliquary',x:1,y:68,w:44,h:20,r:-2.5,kind:'border',stop:6,label:'Reliquary · maybe',lp:'blue'},
   {note:'Then Williamsburg for good: vintage, dinner, bars.',x:49,y:68,w:49,r:1.5,kind:'handl'},
   {note:'Skinny Dennis, Rocka Rolla, the Levee. Stay where it’s best.',x:3,y:90,w:94,r:-1,kind:'hand'}]},
@@ -72,4 +72,4 @@ const STORY={
   {note:'Flight home · 19:25 → Dublin<small>Taxi from Bayside about 4:15. Manchester 9:15 Monday.</small>',x:3,y:81,w:94,r:-1,kind:'ticket'}]}
 };
 
-const PHOTOS=new Set(['amnh','bee_black','bee_cast','bee_def','bee_gods','bee_hero','bee_knives','bee_rehearse','bluenote','burp','bushwick','chinatown','cityisland','cloisters','cold','coldantiques','coldriver','continental','dream','ear','earinside','grandcentral','guggenheim','henson','hensongallery','illustrators','illustratorsgallery','loveday','movingimage','panorama','panoramadetail','pdt','reliquary','cloister_h','sunny','tomi','transit','washsq']);
+const PHOTOS=new Set(['russ','bowery','neirs','ridgewood','jhfood','promenade','amnh','bee_black','bee_cast','bee_def','bee_gods','bee_hero','bee_knives','bee_rehearse','bluenote','burp','bushwick','chinatown','cityisland','cloisters','cold','coldantiques','coldriver','continental','dream','ear','earinside','grandcentral','guggenheim','henson','hensongallery','illustrators','illustratorsgallery','loveday','movingimage','panorama','panoramadetail','pdt','reliquary','cloister_h','sunny','tomi','transit','washsq']);
