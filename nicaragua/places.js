@@ -26,17 +26,19 @@ const PLACES={
  'Shuttle to Managua airport':[12.1415,-86.1682]
 };
 const LEGS={
- 'Car or shuttle to León':{label:'Car · about 2 h'},
- 'Las Peñitas for sunset':{label:'Taxi · about 30 min'},
- 'Cerro Negro boarding':{label:'Tour truck · about 1 h'},
- 'Back in León, food and a rest':{label:'Tour truck back'},
- 'Shuttle León → San Jorge':{label:'Shuttle · 3½–5 h'},
- 'The ferry to Moyogalpa':{label:'Ferry · about 70 min',mode:'ferry'},
- 'Taxi to Santa Cruz, check in':{label:'Taxi · about 45 min'},
- 'Río Istián kayaking (leading choice)':{label:'Taxi or moped'},
- 'Wet Wednesday at Raindance':{label:'Back by 3pm'},
- 'Taxi to Moyogalpa':{label:'Taxi · about 45 min'},
- 'Ferry back to San Jorge':{label:'Ferry · about 70 min',mode:'ferry'},
- 'San Jorge → Granada':{label:'Shuttle or taxi · about 1½ h'},
- 'Shuttle to Managua airport':{label:'Shuttle · about 75 min'}
+ 'Car or shuttle to León':{mode:'car',label:'Car · about 2 h',how:'Private car or shuttle, 2–3 hours north. Leave as soon as immigration lets you. Not booked yet.'},
+ 'Las Peñitas for sunset':{mode:'car',label:'Taxi · 30 min',how:'Taxi or chicken bus to the coast, about 30 minutes. Only if the sunset earns the drive.'},
+ 'Cerro Negro boarding':{mode:'car',label:'Tour truck · 1 h',how:'The tour picks you up and drives out on dirt roads, about an hour.'},
+ 'Back in León, food and a rest':{mode:'car',label:'Tour truck back',how:'The tour drops you back in León mid-afternoon.'},
+ 'Shuttle León → San Jorge':{mode:'car',label:'Shuttle · 3½–5 h',how:'Direct shuttle south to the San Jorge ferry pier. Aim for a 7:00 start; be at the pier by 15:00.'},
+ 'The ferry to Moyogalpa':{mode:'ferry',label:'Ferry · 70 min',how:'Buy the ticket at the pier. Ferries roughly every 30–60 minutes; the last one leaves 17:30–18:00. Sit on deck.'},
+ 'Taxi to Santa Cruz, check in':{mode:'car',label:'Taxi · 45 min',how:'Taxi across the island from the Moyogalpa pier to Santa Cruz, about 45 minutes.'},
+ 'Río Istián kayaking (leading choice)':{mode:'car',label:'Taxi or moped',how:'Taxi, or a moped only with the licence and insurance sorted. Ask the hostel about the transfer.'},
+ 'Wet Wednesday at Raindance':{mode:'car',label:'Back by 3pm',how:'Back to the hostel for lunch and a shower before the party starts at 3.'},
+ 'Taxi to Moyogalpa':{mode:'car',label:'Taxi · 45 min',how:'Taxi back to the Moyogalpa pier. Not the first ferry after the party.'},
+ 'Ferry back to San Jorge':{mode:'ferry',label:'Ferry · 70 min',how:'The ferry back to the mainland.'},
+ 'San Jorge → Granada':{mode:'car',label:'Shuttle · 1½ h',how:'Shuttle or taxi north to Granada, about 1½ hours. Door to door today is 3–4½ hours.'},
+ 'La Calzada and a social hostel':{mode:'walk',label:'Walk · 5 min',how:'Walk east from the Parque Central down La Calzada.'},
+ 'A short walk in Granada':{mode:'walk',label:'Walk',how:'A slow loop of the colonial centre.'},
+ 'Shuttle to Managua airport':{mode:'car',label:'Shuttle · 75 min',how:'Shared or private shuttle, about 75 minutes. Leave 10:30–11:00 for the 15:40 flight.'}
 };

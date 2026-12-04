@@ -269,5 +269,109 @@
   "title": "washington square park",
   "width": 1024,
   "height": 678
+ },
+ {
+  "id": "russ",
+  "source": "https://www.flickr.com/photos/70118259@N00/3096266724",
+  "credit": "j_bary on Flickr · CC BY 2.0",
+  "title": "Russ & Daughters Appetizers",
+  "width": 1024,
+  "height": 768
+ },
+ {
+  "id": "essex",
+  "source": "https://www.flickr.com/photos/10485077@N06/49442319192",
+  "credit": "edenpictures on Flickr · CC BY 2.0",
+  "title": "Essex Market",
+  "width": 768,
+  "height": 1024
+ },
+ {
+  "id": "neirs",
+  "source": "https://www.flickr.com/photos/48099890@N08/8448151799",
+  "credit": "Hobo Matt on Flickr · CC BY-NC-SA 2.0",
+  "title": "UNION COURSE",
+  "width": 1024,
+  "height": 768
+ },
+ {
+  "id": "tenement",
+  "source": "https://www.flickr.com/photos/16801915@N06/8190434837",
+  "credit": "Reading Tom on Flickr · CC BY 2.0",
+  "title": "The Tenement Museum",
+  "width": 1024,
+  "height": 768
+ },
+ {
+  "id": "jhfood",
+  "source": "https://www.flickr.com/photos/19364205@N00/10664471204",
+  "credit": "elyaqim on Flickr · CC BY-SA 2.0",
+  "title": "DSCN2150",
+  "width": 1024,
+  "height": 768
+ },
+ {
+  "id": "promenade",
+  "source": "https://www.flickr.com/photos/33822654@N06/4374127971",
+  "credit": "JulieFinestone on Flickr · CC BY 2.0",
+  "title": "Brooklyn Heights Promenade",
+  "width": 1024,
+  "height": 681
+ },
+ {
+  "id": "lucky13",
+  "source": "https://www.flickr.com/photos/36330825983@N01/5858610409",
+  "credit": "Keith H. Putnam on Flickr · CC BY-NC-SA 2.0",
+  "title": "Travis GD 6",
+  "width": 1024,
+  "height": 804
+ },
+ {
+  "id": "ridgewood",
+  "source": "https://www.flickr.com/photos/92921037@N00/5422988589",
+  "credit": "Jorge Quinteros on Flickr · CC BY-NC-ND 2.0",
+  "title": "Shutdown Theatre",
+  "width": 1024,
+  "height": 680
+ },
+ {
+  "id": "evillage",
+  "source": "https://www.flickr.com/photos/44613506@N07/5437579222",
+  "credit": "(vincent desjardins) on Flickr · CC BY 2.0",
+  "title": "New York City, Manhattan, East Village, St. Marks Place",
+  "width": 1024,
+  "height": 683
+ },
+ {
+  "id": "bowery",
+  "source": "https://www.flickr.com/photos/97544179@N00/14054765535",
+  "credit": "Paolo Margari | paolomargari.eu on Flickr · CC BY 2.0",
+  "title": "Just a touch of Bowery, New York USA",
+  "width": 1024,
+  "height": 683
+ },
+ {
+  "id": "gowanus",
+  "source": "https://www.flickr.com/photos/91008793@N00/14627641975",
+  "credit": "bobistraveling on Flickr · CC BY 2.0",
+  "title": "07 Canal Gowanus Brooklyn NY 0489",
+  "width": 1024,
+  "height": 768
+ },
+ {
+  "id": "alphabet",
+  "source": "https://www.flickr.com/photos/44028103@N07/8642102829",
+  "credit": "WanderingtheWorld (www.ChrisFord.com) on Flickr · CC BY-NC 2.0",
+  "title": "'East Village from Above', United States, New York, New York City, East Village",
+  "width": 1024,
+  "height": 683
+ },
+ {
+  "id": "atlantic",
+  "source": "https://www.flickr.com/photos/8518656@N07/3295491237",
+  "credit": "Jay Woodworth on Flickr · CC BY 2.0",
+  "title": "Atlantic Avenue, Brooklyn",
+  "width": 1024,
+  "height": 680
  }
 ]
