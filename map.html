@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1d1b20">
+<title>New York Guide · A Few Good Detours</title>
+<meta name="description" content="The New York week on a map, with every move drawn and a photo for each stop.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="assets/tripmap.css">
+<script src="data.js"></script><script src="story.js"></script><script src="places.js"></script>
+<script src="assets/vendor/leaflet/leaflet.js"></script>
+</head>
+<body>
+<header class="tm-top"><h1>New York, day by day<small>6–12 and 19–20 December</small></h1>
+<nav><a href="map.html" aria-current="page">New York</a><a href="nicaragua/map.html">Nicaragua</a><a href="new-york.html">The zine</a></nav></header>
+<nav id="tm-days" aria-label="Pick a day"></nav>
+<div class="tm-wrap"><div id="tm-hero"></div><div id="tm-map" role="region" aria-label="Map of the week"></div><main id="tm-list"></main></div>
+<dialog id="tm-box"><button type="button" data-close>Close</button><figure><img alt=""><figcaption></figcaption></figure></dialog>
+<script>
+const CREDITS={},CAPTION={};
+/* Captions: the zine's gallery titles first, then the collage labels, then the stop the photo belongs to. */
+Object.assign(CAPTION,PHOTO_INFO);
+TRIP.days.forEach(d=>{(d.gallery||[]).forEach(g=>{if(g.image&&!CAPTION[g.image])CAPTION[g.image]=g.title;});
+ d.stops.forEach(s=>{if(typeof s.image==='string'&&!CAPTION[s.image])CAPTION[s.image]=s.name;});
+ (STORY[d.id]?.pieces||[]).forEach(p=>{if(p.img&&!CAPTION[p.img])CAPTION[p.img]=p.cap||(p.stop!=null&&d.stops[p.stop]?.name)||p.label||'';});});
+window.TRIPMAP={year:2026,trip:'ny',tz:'America/New_York',title:'Your New York week',blurb:'Nine days. Tap a day for the story, the map and every move.',
+ has:id=>!!(id&&(PHOTOS.has(id)||PHOTO_INFO[id])),
+ photo:id=>'assets/'+id+'.webp',
+ alt:id=>CAPTION[id]||'',
+ caption:id=>CAPTION[id]||'',
+ credit:id=>{const c=CREDITS[id];return c?`Photo: <a href="${c.source}" target="_blank" rel="noopener">${c.credit}</a>`:'';}
+};
+fetch('assets/credits.json').then(r=>r.json()).then(list=>list.forEach(c=>CREDITS[c.id]=c)).catch(()=>{});
+</script>
+<script src="assets/tripmap.js"></script>
+</body></html>

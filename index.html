@@ -48,6 +48,7 @@ body{background:var(--night);color:var(--paper);font-family:Arial,Helvetica,sans
 .paper span{display:block;font-size:11px;line-height:1.25;margin-top:4px}
 .hint{flex:1;font-family:Georgia,serif;font-style:italic;font-size:15px;line-height:1.25;color:var(--orange)}
 .hint b{display:block;font-style:normal;font-family:var(--ui);font-variation-settings:'wdth' 80,'wght' 800;font-size:12px;letter-spacing:1.5px;color:#9fc8bb;margin-top:6px}
+.hint .maps{display:block;margin-top:8px;font-size:13px;color:#e9e1cf}.hint .maps a{color:var(--orange);font-weight:700}
 .zoomer{position:fixed;z-index:50;pointer-events:none;object-fit:cover;object-position:top;transition:all .55s cubic-bezier(.6,0,.2,1);box-shadow:0 20px 50px rgba(0,0,0,.6)}
 @media (prefers-reduced-motion:reduce){.zoomer,.slot{transition:none}}
 </style>
@@ -66,7 +67,7 @@ body{background:var(--night);color:var(--paper);font-family:Arial,Helvetica,sans
    </div>
    <div class="counter">
     <div class="paper"><small>The Daily Detour</small><strong id="headline">Two weeks till New York</strong><span id="subline">Man → Dublin → JFK, Sun 6 Dec</span></div>
-    <p class="hint">Pick an issue.<b>TAP A COVER</b></p>
+    <p class="hint">Pick an issue.<b>TAP A COVER</b><span class="maps">Day-by-day guide, with maps and trains: <a href="map.html">New York</a> · <a href="nicaragua/map.html">Nicaragua</a></span></p>
    </div>
   </div>
  </main>
