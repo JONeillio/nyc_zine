@@ -7,35 +7,38 @@ const STORY={
   {img:'ear_ext',fb:{img:'ear',pos:'center 85%'},x:2,y:47,w:44,h:31,r:-3,kind:'border tape',cap:'326 Spring Street'},
   {note:'One of the oldest bars in the city. Proper old school.',x:3,y:82,w:44,r:-1.5,kind:'hand'},
   {note:'Land 2pm. Dinner nearby, nothing long.',x:52,y:84,w:46,r:1.5,kind:'sticker'}]},
- mon:{kicker:'DAY TRIP',tile:'Cold Spring',cover:'cs_banner',line:'An hour up the Hudson. Antiques, river, quiet.',pieces:[
-  {img:'cs_banner',fb:{img:'cold'},x:0,y:0,w:100,h:44,kind:'cut',stop:1,time:'MIDDAY',label:'Cold Spring',lp:'big'},
-  {img:'coldantiques',x:51,y:40,w:49,h:29,r:2.5,kind:'border',stop:1,label:'Antiques Center',lp:'right'},
-  {img:'cs_frozen',fb:{img:'grandcentral',stop:0,label:'Grand Central'},x:1,y:42,w:50,h:28,r:-2,kind:'border tape',stop:2,label:'The Hudson'},
-  {img:'coldriver',x:2,y:72,w:46,h:26,r:1.5,kind:'border',stop:2,label:'Waterfront lunch'},
-  {img:'grandcentral',need:'cs_frozen',x:70,y:69,w:29,kind:'round',stop:0},
-  {note:'Main Street, antiques, river air. Train back.',x:52,y:89,w:46,r:-1,kind:'sticker'}]},
- tue:{kicker:'QUEENS & JAZZ',tile:'Queens & Tomi',cover:'tomi',line:'Rummage in Queens. Jazz in a tiny room.',pieces:[
-  {img:'loveday',x:0,y:0,w:60,h:47,r:-1.5,kind:'border',stop:1,time:'AFTERNOON',label:'Queens vintage'},
-  {img:'astoria30',fb:{img:null,note:'Astoria for vintage. Long rummage.',kind:'sticker',h:null,y:10},x:58,y:4,w:42,h:33,r:3,kind:'border tape',cap:'30th Avenue, Astoria'},
-  {note:'Loveday 31, maybe. Lunch on the way.',x:60,y:39,w:39,r:1,kind:'handl'},
-  {img:'tomi',x:6,y:50,w:94,h:36,kind:'cutb',stop:2,time:'5 PM',label:'Tomi Jazz',lp:'big'},
-  {note:'Walk-ins only. Early, or you’re queuing.',x:0,y:88,w:52,r:-2,kind:'sticker'},
-  {note:'Coffee first with K’s friend.',x:56,y:89,w:43,r:1,kind:'hand'}]},
- wed:{kicker:'DAY OFF',tile:'Dinosaurs & a spiral',cover:'amnh',line:'Dinosaurs, a spiral, then a very quiet beer.',pieces:[
-  {img:'amnh',x:0,y:0,w:100,h:40,kind:'cut',stop:1,time:'11 AM',label:'Natural History',lp:'big'},
-  {img:'guggenheim',x:1,y:39,w:58,h:27,r:-2,kind:'border tape',stop:2,label:'Guggenheim · maybe',lp:'blue'},
-  {note:'Twenty minutes across the park. Spiral from the top down.',x:61,y:42,w:38,r:1.5,kind:'handl'},
-  {img:'burp',x:38,y:64,w:62,h:28,r:2,kind:'border',stop:3,time:'7 PM',label:'Burp Castle',lp:'right'},
-  {note:'Breakfast together. No rush.',x:1,y:70,w:36,r:-2,kind:'sticker'},
-  {note:'Monk murals, Belgian beer, everyone whispering.',x:0,y:84,w:38,r:0,kind:'hand'}]},
- thu:{kicker:'SOLO DAY',tile:'Trains, drawings & Dream House',cover:'transit',line:'Old trains, drawings, a purple evening.',pieces:[
-  {img:'transit',x:0,y:0,w:100,h:33,kind:'cut',stop:0,time:'10 AM',label:'Transit Museum',lp:'big'},
-  {img:'illustratorsgallery',x:1,y:32,w:52,h:25,r:-2.5,kind:'border tape',stop:1,time:'1:30',label:'Illustrators',lp:'right'},
-  {note:'Coffee at the 128 Bar halfway round.',x:56,y:35,w:42,r:2,kind:'sticker'},
-  {img:'dream',x:30,y:56,w:70,h:30,r:1.5,kind:'cutb',stop:2,time:'4:30 PM',label:'Dream House',lp:'big blue top'},
-  {note:'Open till 10. No rush.',x:0,y:62,w:29,r:-3,kind:'handl'},
-  {img:'sunny',x:1,y:79,w:40,h:20,r:-2,kind:'border',stop:3,label:'Sunny’s · maybe',lp:'blue'},
-  {note:'Sunny’s in Red Hook if you’ve still got legs. Music 8 till 10.',x:45,y:88,w:54,r:0,kind:'handl'}]},
+ mon:{kicker:'BUSHWICK TO BAYSIDE',tile:'Bushwick & the candles',cover:'bushwick',line:'Murals, a tavern from 1829, Colombian candles. A and V at 8.',pieces:[
+  {img:'bushwick',x:0,y:0,w:64,h:33,r:-1.5,kind:'border',stop:0,time:'9 AM',label:'Bushwick walls',lp:'right'},
+  {note:'Neir’s Tavern. Since 1829. Goodfellas. Opens at 2.',x:62,y:3,w:37,r:2,kind:'sticker'},
+  {note:'Rudy’s bakery in Ridgewood, since 1934.',x:2,y:36,w:42,r:-1.5,kind:'hand'},
+  {note:'Jackson Heights on foot. Dumplings first, then Colombian bakeries.',x:47,y:37,w:51,r:1.5,kind:'handl'},
+  {note:'5:25 · La Noche de las Velitas<small>34th Ave, 93rd–94th. Candles, hot chocolate. Free.</small>',x:3,y:50,w:94,r:-1,kind:'ticket'},
+  {note:'Sideshow and Terraza 7 are optional. Drop them if the trains fight you.',x:3,y:65,w:56,r:1,kind:'sticker'},
+  {note:'8 PM · A and V at One Station Plaza<small>Leave Jackson Heights by 6:25. The 7, then the LIRR.</small>',x:3,y:82,w:94,r:-1,kind:'ticket'}]},
+ tue:{kicker:'LIVE MUSIC',tile:'Bagels, bluegrass, jazz',cover:'washsq',line:'Bagels and records by day. Bluegrass, then a jazz jam.',pieces:[
+  {img:'washsq',x:0,y:0,w:100,h:42,kind:'cut',stop:7,time:'6 PM',label:'Washington Square',lp:'big'},
+  {note:'9 AM · Russ & Daughters, since 1914. Smoked salmon bagel.',x:2,y:44,w:46,r:-1.5,kind:'sticker'},
+  {note:'Records, punk and zines: Limited to One, Generation, Village Works.',x:51,y:45,w:47,r:1.5,kind:'handl'},
+  {note:'4 PM · Wild Horses. Cosmic country on the Bowery.',x:2,y:60,w:46,r:-1,kind:'hand'},
+  {note:'Tree lighting at 6, if it’s on. Check the page first.',x:52,y:61,w:46,r:1.5,kind:'sticker'},
+  {note:'8 PM · Lucinda’s<small>Live bluegrass, Avenue A. Check the door.</small>',x:3,y:75,w:94,r:-1,kind:'ticket'},
+  {note:'Late · Mona’s hot-jazz jam. Band 9, jam from 10:30.',x:3,y:89,w:94,r:1,kind:'handl'}]},
+ wed:{kicker:'DAY OFF',tile:'Junk, dancing & a quiet beer',cover:'burp',line:'An antiques barn, a street-dance Nutcracker, a very quiet beer.',pieces:[
+  {img:'burp',x:0,y:0,w:100,h:38,kind:'cut',stop:4,time:'7 PM',label:'Burp Castle',lp:'big'},
+  {note:'Morning · Mother of Junk, Williamsburg. 45–90 minutes of Americana.',x:2,y:40,w:46,r:-1.5,kind:'sticker'},
+  {img:'guggenheim',x:49,y:40,w:50,h:23,r:2.5,kind:'border tape',stop:3,label:'NutWAACKer · maybe',lp:'blue'},
+  {note:'Street-dance Nutcracker, 7pm. One listing only. Check tickets.',x:3,y:62,w:44,r:1,kind:'handl'},
+  {img:'pdt',x:50,y:66,w:48,h:22,r:-2,kind:'border',stop:5,label:'PDT · maybe',lp:'blue'},
+  {note:'Moving Image and the Cloisters are shut on Wednesdays.',x:2,y:82,w:46,r:-1.5,kind:'hand'},
+  {note:'Monk murals, Belgian beer, everyone whispering.',x:52,y:90,w:46,r:1,kind:'hand'}]},
+ thu:{kicker:'BROOKLYN',tile:'Old trains & dive bars',cover:'transit',line:'Old trains, a metal bar, Williamsburg at night.',pieces:[
+  {img:'transit',x:0,y:0,w:100,h:34,kind:'cut',stop:1,time:'10:30 AM',label:'Transit Museum',lp:'big'},
+  {note:'Start with the Promenade and a coffee. Skyline first.',x:2,y:36,w:44,r:-2,kind:'hand'},
+  {note:'Then Sahadi’s on Atlantic Ave, and the Gowanus artists’ market.',x:50,y:37,w:48,r:2,kind:'sticker'},
+  {note:'2 PM · Lucky 13 Saloon<small>Metal dive on Sackett St. Ring ahead about afternoon entry.</small>',x:3,y:52,w:94,r:-1,kind:'ticket'},
+  {img:'reliquary',x:1,y:68,w:44,h:20,r:-2.5,kind:'border',stop:6,label:'Reliquary · maybe',lp:'blue'},
+  {note:'Then Williamsburg for good: vintage, dinner, bars.',x:49,y:68,w:49,r:1.5,kind:'handl'},
+  {note:'Skinny Dennis, Rocka Rolla, the Levee. Stay where it’s best.',x:3,y:90,w:94,r:-1,kind:'hand'}]},
  fri:{kicker:'BIG NIGHT',tile:'Tiny city, big night',cover:'bee_gods',line:'A tiny city by day. The big one at night.',pieces:[
   {img:'panorama',x:0,y:0,w:60,h:27,r:-1,kind:'border',stop:1,time:'NOON',label:'The Panorama'},
   {img:'panoramadetail',x:58,y:1,w:42,h:19,r:3,kind:'border tape',stop:1,cap:'Tiny streets at the Queens Museum'},
@@ -69,4 +72,4 @@ const STORY={
   {note:'Flight home · 19:25 → Dublin<small>Taxi from Bayside about 4:15. Manchester 9:15 Monday.</small>',x:3,y:81,w:94,r:-1,kind:'ticket'}]}
 };
 
-const PHOTOS=new Set(['amnh','bee_black','bee_cast','bee_def','bee_gods','bee_hero','bee_knives','bee_rehearse','bluenote','burp','chinatown','cityisland','cloisters','cold','coldantiques','coldriver','continental','dream','ear','earinside','grandcentral','guggenheim','henson','hensongallery','illustrators','illustratorsgallery','loveday','movingimage','panorama','panoramadetail','pdt','reliquary','cloister_h','sunny','tomi','transit']);
+const PHOTOS=new Set(['amnh','bee_black','bee_cast','bee_def','bee_gods','bee_hero','bee_knives','bee_rehearse','bluenote','burp','bushwick','chinatown','cityisland','cloisters','cold','coldantiques','coldriver','continental','dream','ear','earinside','grandcentral','guggenheim','henson','hensongallery','illustrators','illustratorsgallery','loveday','movingimage','panorama','panoramadetail','pdt','reliquary','cloister_h','sunny','tomi','transit','washsq']);

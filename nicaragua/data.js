@@ -1,211 +1,267 @@
-/* Nicaragua, Sunday 13 – Friday 18 December 2026.
-   Source of truth: NICARAGUA_MASTER_README (updated 22 November 2026).
-   A proposed ground itinerary. Only the Avianca flights are booked.
-   Every price is for one person paying alone, in US dollars, with pounds at a fixed $1 = £0.764.
-   kind labels:
-     published = an operator's own listed price or fee
-     observed  = seen on a live booking calendar for these dates, not held or booked
-     allowance = a planning budget for something not yet chosen or quoted
-     official  = a government-published fee */
-
-/* Photos.
-   fallback: a verified, openly licensed local photo of the same place, shown only if the remote photo fails to load.
-   Remote photos come from the operators' and tourism board's own pages (see README §10).
-   No redistribution licence was established, and this repository is public, so these are
-   shown from their source URLs, never copied into the repo. Credit and source travel with each one.
-   Local photos (src without http) are Wikimedia Commons or drawn for this zine; see assets/credits.json. */
+/* Nicaragua, 13–18 December 2026: León, Ometepe, Granada.
+   Route from the revised plan agreed with the group (supersedes the earlier El Hoyo / Las Peñitas plan).
+   Only the flights are booked. Prices are for one person, in USD, with pounds at a fixed rate.
+   Facts were checked on 4 December 2026 from public listings; anything I could not confirm says so. */
 const PHOTOS = {
-  cerroUp:   { src: "https://static.wixstatic.com/media/5fc1d5_96b66bd9d6794718a29b6230f3eccbd0~mv2.jpg", source: "https://www.holaholatours.com/tours-1/boarding,-camping,-lake", credit: "Hola Hola Tours", alt: "A group carrying volcano boards up the black gravel of Cerro Negro", caption: "Cerro Negro: carrying the boards up", fallback: "boarding" },
-  cerroDown: { src: "https://static.wixstatic.com/media/5fc1d5_32e7c34489864a2f869fb336f29587ab~mv2.jpg", source: "https://www.holaholatours.com/tours-1/boarding,-camping,-lake", credit: "Hola Hola Tours", alt: "A rider sliding down the dark volcanic slope of Cerro Negro on a board", caption: "Cerro Negro: the way down", fallback: "boarding" },
-  hoyo:      { src: "https://www.volcanodaynicaragua.com/img/el-hoyo.jpg", source: "https://www.volcanodaynicaragua.com/tours/el-hoyo/", credit: "Volcano Day Nicaragua", alt: "El Hoyo volcano, with the large hollow in its flank", caption: "El Hoyo, the hollow in the volcano" },
-  view:      { src: "https://static.wixstatic.com/media/5fc1d5_a9cce317f3814b40a79f0fc7a8b92c61~mv2.jpg", source: "https://www.holaholatours.com/tours-1/el-hoyo-camping", credit: "Hola Hola Tours", alt: "The view from the El Hoyo overnight route", caption: "From the overnight route. Conditions vary." },
-  campsite:  { src: "https://www.jackandjilltravel.com/wp-content/uploads/2013/05/IMG_6420.jpg", source: "https://www.jackandjilltravel.com/el-hoyo-trek-leon/", credit: "Jack and Jill Travel", alt: "Tents at the El Hoyo campsite, photographed in 2013", caption: "The El Hoyo campsite in 2013. Not your tent or pitch." },
-  asososca:  { src: "https://images.squarespace-cdn.com/content/v1/6a11ea05884b275a28b22403/453d56e8-94b6-48c4-923c-2356dba68c9d/IMG_8867_HEIC.jpg", source: "https://www.volcanolifenicaragua.com/el-hoyo-and-lake-asososca", credit: "Volcano Life Nicaragua", alt: "Lake Asososca, a crater lake below El Hoyo", caption: "Lake Asososca" },
-  leonCentre:{ src: "https://www.mapanicaragua.com/wp-content/uploads/2020/08/Parque-Central-Juan-Jos%C3%A9-Quezada_leon_arquitectura6.jpg", source: "https://www.mapanicaragua.com/en/municipio-de-leon/", credit: "Mapa Nacional de Turismo / Nicaragua", alt: "Parque Central in León with the white cathedral behind", caption: "León, Parque Central", fallback: "leonpark" },
-  leonFood:  { src: "https://www.mapanicaragua.com/wp-content/uploads/2020/08/Gallopinto-en-fritangas-de-Le%C3%B3n.jpg", source: "https://www.mapanicaragua.com/en/municipio-de-leon/", credit: "Mapa Nacional de Turismo / Nicaragua", alt: "Gallo pinto and fried food at a León fritanga", caption: "Fritanga food in León. No particular place booked.", fallback: "leonfruit" },
-  coast:     { src: "https://www.mapanicaragua.com/wp-content/uploads/2021/08/Isla-Juan-Venado-playa-Las-Penitas-600x402.jpg", source: "https://www.mapanicaragua.com/en/municipio-de-leon/", credit: "Mapa Nacional de Turismo / Nicaragua", alt: "The beach at Las Peñitas with Juan Venado island", caption: "Las Peñitas and Juan Venado", fallback: "penitasbeach" },
-  manoCommunal:{ src: "https://static.wixstatic.com/media/b547dc_c0458999488443598ed1035db10899b0~mv2.jpg", source: "https://www.manoamanoecohostel.com/the-hostel", credit: "Mano a Mano Hostel, Las Peñitas", alt: "Timber communal spaces at Mano a Mano hostel", caption: "Mano a Mano: the communal spaces" },
-  manoShared:{ src: "https://static.wixstatic.com/media/b547dc_ee811c03f9824637acde32c93767e01b~mv2.jpg", source: "https://www.manoamanoecohostel.com/the-hostel", credit: "Mano a Mano Hostel, Las Peñitas", alt: "The courtyard and shared spaces at Mano a Mano", caption: "Mano a Mano: the courtyard. A candidate, not a booking." },
-  manoBar:   { src: "https://static.wixstatic.com/media/b547dc_6fc82a4569384c5f8bb856dc4c2d744b~mv2_d_3632_5456_s_4_2.jpeg", source: "https://www.manoamanoecohostel.com/the-hostel", credit: "Mano a Mano Hostel, Las Peñitas", alt: "Mano a Mano's beach bar, a promotional image with menu text", caption: "Mano’s bar, a promo image with menu text. Not a crowd report.", portrait: true },
-  bigfoot:   { src: "https://static.wixstatic.com/media/f506f2_19e75c9eb8e04dcc88bf3eb1003fac41~mv2.png", source: "https://www.bigfoothostelleon.com/", credit: "Bigfoot Hostel León", alt: "Room photos from Bigfoot Hostel León", caption: "Bigfoot’s own room photos. Optional, not booked." },
-  penitasbeach: { src: "penitasbeach", alt: "The long beach at Las Peñitas under an evening sky", caption: "Las Peñitas beach" },
-  penitassunset:{ src: "penitassunset", alt: "Sunset over the Pacific from a thatched beach bar with a hammock", caption: "Sunset from a Las Peñitas beach bar (not Mano)" },
-  fishhaul:  { src: "fishhaul", alt: "Freshly landed fish laid out in a crate in Las Peñitas", caption: "The day’s catch, Las Peñitas" },
-  breakfast: { src: "breakfast", alt: "Gallo pinto, fried cheese and two fried eggs", caption: "Gallo pinto breakfast, Las Peñitas" },
-  venadosunrise:{ src: "venadosunrise", alt: "Sunrise over the estuary behind Las Peñitas, with a boat pulled up on the bank", caption: "Sunrise on the estuary and Juan Venado" },
-  viaviaband:{ src: "viaviaband", alt: "A rock band with electric guitars playing in front of a painted wall at ViaVia, León", caption: "A band at ViaVia, León, on a past night. Not a listing for your dates." },
-  viaviaband2:{ src: "viaviaband2", alt: "An acoustic band playing to a crowd at ViaVia, León", caption: "Another past night at ViaVia" },
-  leonnight: { src: "leonnight", alt: "People out on a León street in the evening, under street lights", caption: "An evening in León (2015)" },
-  leonpark:  { src: "leonpark", alt: "Parque Central in León at night, lit up and busy", caption: "Parque Central at night" },
-  leonfruit: { src: "leonfruit", alt: "A fruit stall piled with bananas and melons in León", caption: "Fruit stall, León" },
-  leonmural: { src: "leonmural", alt: "A long painted mural beside a corner bar in León", caption: "A León mural, beside Bar el Mirador (2017)" },
-  boarding:  { src: "boarding", alt: "Volcano boarders on the slope of Cerro Negro", caption: "Cerro Negro" },
-  leon:      { src: "leon", alt: "León's rooftops and cathedral domes seen from the cathedral roof", caption: "León from the cathedral roof" },
-  tona:      { src: "tona", alt: "A cold bottle of Toña beer", caption: "A cold Toña" },
-  route:     { src: "route", alt: "A drawn map of the route: León, Cerro Negro, El Hoyo, Lake Asososca, back to León, Las Peñitas, then Managua airport", caption: "The route. Drawn map, not to scale." },
-  routecoast:{ src: "routecoast", alt: "A drawn close-up map of León, the volcanoes and Las Peñitas", caption: "León, the volcanoes and the coast. Drawn map." }
+  leon: {src: 'leon', alt: 'León’s rooftops and cathedral domes seen from the cathedral roof', caption: 'León from the cathedral roof'},
+  leonpark: {src: 'leonpark', alt: 'Parque Central in León at night, lit up', caption: 'Parque Central, León, at night'},
+  leonnight: {src: 'leonnight', alt: 'A León street in the evening, with old colonial walls', caption: 'Evening in León'},
+  leonfruit: {src: 'leonfruit', alt: 'A fruit stall in León', caption: 'Fruit stall in León'},
+  leonmural: {src: 'leonmural', alt: 'A wall painting beside Bar el Mirador in León', caption: 'Bar el Mirador and its mural, León'},
+  tona: {src: 'tona', alt: 'A bottle of Toña, the local beer', caption: 'Toña, the local beer'},
+  viaviaband: {src: 'viaviaband', alt: 'A band playing at ViaVia in León', caption: 'A band at ViaVia, León'},
+  viaviaband2: {src: 'viaviaband2', alt: 'A band playing at ViaVia in León', caption: 'A band at ViaVia, León'},
+  boarding: {src: 'boarding', alt: 'Someone sliding down Cerro Negro’s black slope on a board', caption: 'Volcano boarding on Cerro Negro'},
+  ferry: {src: 'ferry', alt: 'A red, blue and yellow ferry at the pier with Ometepe’s volcano behind it', caption: 'The ferry pier, with Ometepe behind'},
+  lake: {src: 'lake', alt: 'Ometepe seen across Lake Nicaragua, with sun on the water', caption: 'Ometepe across the lake'},
+  fields: {src: 'fields', alt: 'Green fields below Concepción volcano', caption: 'Concepción above the fields'},
+  omeview: {src: 'omeview', alt: 'Concepción volcano through trees on the lakeshore', caption: 'Concepción from the shore'},
+  sunset: {src: 'sunset', alt: 'Concepción volcano as a black shape against an orange sunset', caption: 'Concepción at sunset'},
+  ojo: {src: 'ojo', alt: 'A clear spring-fed pool surrounded by trees at Ojo de Agua', caption: 'Ojo de Agua'},
+  sanramon: {src: 'sanramon', alt: 'San Ramón waterfall falling down a green rock face', caption: 'San Ramón waterfall'},
+  plaza: {src: 'plaza', alt: 'Granada’s Parque Central with the yellow cathedral and a Nicaraguan flag', caption: 'Parque Central, Granada'},
+  cathedral: {src: 'cathedral', alt: 'Granada cathedral, yellow with red domes', caption: 'Granada cathedral'},
+  calzada: {src: 'calzada', alt: 'Tables spilling onto La Calzada, Granada, at night', caption: 'La Calzada at night'},
+  calzada_day: {src: 'calzada_day', alt: 'La Calzada, Granada, by day, a pedestrian street lined with cafés', caption: 'La Calzada by day'},
+  merced: {src: 'merced', alt: 'La Merced church and bell tower in Granada', caption: 'La Merced, Granada'},
+  street: {src: 'street', alt: 'A horse-drawn carriage on a yellow-walled Granada street', caption: 'A Granada street'},
+  mombacho: {src: 'mombacho', alt: 'Granada rooftops with Mombacho volcano behind', caption: 'Granada, with Mombacho behind'},
+  isletas: {src: 'isletas', alt: 'Calm water and green banks among the Isletas de Granada', caption: 'Las Isletas'},
+  penitasbeach: {src: 'penitasbeach', alt: 'Waves on the beach at Las Peñitas', caption: 'Las Peñitas beach'},
+  penitassunset: {src: 'penitassunset', alt: 'Sunset over a Las Peñitas beach bar', caption: 'Sunset at a Las Peñitas beach bar'}
 };
 
 const TRIP = {
-  "fx": { "gbpPerUsd": 0.764, "checked": "22 November 2026", "source": "https://wise.com/gb/currency-converter/usd-to-gbp-rate/history/22-11-2026" },
-  "flight": { "gbp": 783.80, "label": "Avianca return, already paid" },
-  "nights": [
-    { "day": "Sun 13", "where": "León", "what": "Bed, paid (night 1 of 2)", "kind": "paid" },
-    { "day": "Mon 14", "where": "El Hoyo", "what": "Tent, included in the tour", "kind": "camp" },
-    { "day": "Tue 15", "where": "León", "what": "Bed, paid (night 2 of 2)", "kind": "paid" },
-    { "day": "Wed 16", "where": "Mano a Mano", "what": "Dorm bed, paid (coast 1 of 2)", "kind": "paid" },
-    { "day": "Thu 17", "where": "Mano a Mano", "what": "Dorm bed, paid (coast 2 of 2)", "kind": "paid" },
-    { "day": "Fri 18", "where": "In the air", "what": "MGA 15:40 → JFK 00:10 Sat", "kind": "flight" }
+  fx: {gbpPerUsd: 0.764, checked: '22 November 2026', source: 'https://wise.com/gb/currency-converter/usd-to-gbp-rate/history/22-11-2026'},
+  flight: {gbp: 783.8, label: 'Avianca return, already paid'},
+  nights: [
+    {day: 'Sun 13', where: 'León', what: 'Bed, to book (night 1 of 2)', kind: 'paid'},
+    {day: 'Mon 14', where: 'León', what: 'Bed, to book (night 2 of 2)', kind: 'paid'},
+    {day: 'Tue 15', where: 'Ometepe', what: 'Bed around Santa Cruz or Balgüe, to book (night 1 of 2)', kind: 'paid'},
+    {day: 'Wed 16', where: 'Ometepe', what: 'Bed, to book (night 2 of 2)', kind: 'paid'},
+    {day: 'Thu 17', where: 'Granada', what: 'Bed, to book (one night)', kind: 'paid'},
+    {day: 'Fri 18', where: 'In the air', what: 'MGA 15:40 → JFK 00:10 Sat', kind: 'flight'}
   ],
-  "days": [
+  days: [
     {
-      "id": "sun", "day": "Sunday", "date": "13 December", "short": "13", "label": "Land & León",
-      "subtitle": "Land at 08:40, a car to León, find your friends, eat, settle in.",
-      "travel": "Proposed: a private car from the airport, about $80 for the whole vehicle, paid by you. Link the pickup to the actual flight, not a fixed 08:45. The cheaper option is a $25 shared seat that leaves around 13:00, which means a long wait; check it runs on a Sunday first.",
-      "stops": [
-        { "time": "08:40", "name": "Land in Managua", "text": "The flight from San Salvador. Pay the $10 arrival tax in cash, fill in the customs form, then out to the car.", "status": "Booked", "map": "Augusto C. Sandino International Airport Managua", "price": "$10 arrival tax, cash (official)" },
-        { "time": "Late morning", "name": "Car to León", "text": "About 1½–2 hours north. If friends are on the same flight or route and actually travel with you, the car splits; otherwise it’s all yours.", "status": "To book", "map": "Parque Central León Nicaragua", "url": "https://www.leontrekkersnicaragua.com/transfers", "link": "Leontrekkers tariffs", "price": "$80 allowance, whole vehicle" },
-        { "time": "Lunch", "name": "Find the group, eat", "image": "leonFood", "text": "Join wherever your friends are staying if it suits you. Lunch somewhere ordinary: the market or a fritanga, chosen on the day.", "status": "Flexible", "map": "Mercado Central León Nicaragua" },
-        { "time": "Afternoon", "name": "Walk central León", "image": "leonCentre", "text": "Parque Central, the cathedral, the streets around it. Drop into ViaVia to check Monday’s 08:00 start, the gear handover and where your bag stays.", "status": "Proposed", "map": "Catedral de León Nicaragua", "url": "https://leon.viavia.world/home/hotel/", "link": "ViaVia León" },
-        { "time": "Evening", "name": "A few drinks, not a big one", "image": "viaviaband2", "text": "ViaVia’s bar is an easy place to meet. Bigfoot is there if the group wants it. You’ve flown overnight and start at 08:00, so this isn’t the night to go hard.", "status": "Flexible" }
+      id: 'sun', day: 'Sunday', date: '13 December', short: '13', label: 'Land & León',
+      subtitle: 'Land at 08:40, a car north to León, meet the group, drop the bag, keep the afternoon loose.',
+      travel: 'Proposed: a private car or shuttle from the airport, 2–3 hours to León. The $80 whole-vehicle figure comes from an earlier check of a León operator and can be shared by up to four; a search today suggests private transfers can run less, so get a quote. Link the pickup to the real arrival, not a fixed time.',
+      stops: [
+        {time: '08:40', name: 'Land in Managua', text: 'The connection from San Salvador. Immigration, bags, a little cash, then out to the pickup. No sightseeing in Managua.', status: 'Booked', map: 'Augusto C. Sandino International Airport Managua', price: '$10 arrival tax, cash (reported; see Before you go)'},
+        {time: '09:30–10:00', name: 'Car or shuttle to León', text: 'Leave the airport as soon as immigration allows. Aim to be in León around midday. Someone who’s on the same arrival can split the car.', status: 'To book', map: 'Parque Central León Nicaragua', url: 'https://www.leontrekkersnicaragua.com/transfers', link: 'Leontrekkers tariffs', price: '$80 for the vehicle, shareable to four (earlier check)'},
+        {time: '12–2pm', name: 'Find the group, drop bags, eat', image: 'leonfruit', text: 'Find out first where the group is staying and join them if it suits you. Lunch is the market or a fritanga, chosen on the day.', status: 'Flexible', map: 'Mercado Central León Nicaragua'},
+        {time: 'Afternoon', name: 'Walk central León', image: 'leonpark', text: 'You’ve flown overnight, so keep it light. Parque Central, the cathedral (its rooftop, if it’s open), the murals and the streets around them. No museum marathon.', status: 'Flexible', map: 'Parque Central León Nicaragua', url: 'https://www.mapanicaragua.com/en/municipio-de-leon/', link: 'León, tourism board'},
+        {time: 'Afternoon, if it earns it', name: 'Las Peñitas for sunset', image: 'penitassunset', text: 'A Pacific beach village 30–45 minutes from León, with surf lessons, beach bars and sunsets. You weren’t impressed by the beach photos, so this is only worth the drive if the sunset, a lesson or the company makes it so. Don’t build the day around it.', status: 'Optional', map: 'Las Peñitas Nicaragua'},
+        {time: 'Evening', name: 'A social hostel, a few drinks', image: 'viaviaband', text: 'Dinner somewhere local, then a hostel bar or a live-music night with the group. I found no listed event for this Sunday, so ask at the desk when you arrive.', status: 'Flexible'}
       ],
-      "breathing": "Nothing today is booked except the flight. If you’re wrecked, eat and sleep."
+      breathing: 'Nothing here is fixed except the flight. If the afternoon turns into a long nap, that’s a good use of it.'
     },
     {
-      "id": "mon", "day": "Monday", "date": "14 December", "short": "14", "label": "Boarding & El Hoyo",
-      "subtitle": "Slide down Cerro Negro, hike El Hoyo, sleep in a tent on the mountain.",
-      "travel": "Volcano Day meets at ViaVia in León. Published start 08:00, to reconfirm. Transport, guide, tent, mat, sleeping bag, backpack and four meals are included; park fees are not. They ask for 7 litres of water (Hola Hola says 8). Ask which, and how the group carries the gear.",
-      "stops": [
-        { "time": "08:00", "name": "Meet Volcano Day at ViaVia", "text": "Hand over the main bag for storage, pick up the gear, load up. Breakfast before this is on you.", "status": "To confirm", "map": "ViaVia León Nicaragua", "url": "https://www.volcanodaynicaragua.com/tours/el-hoyo/", "link": "Volcano Day: El Hoyo", "price": "$95 published + $10 Cerro Negro + $10 El Hoyo = $115" },
-        { "time": "Morning", "name": "Cerro Negro boarding", "image": "cerroDown", "text": "Walk the board up the black gravel cone, then slide down it. Part of the combo, so no second boarding charge.", "status": "Proposed", "map": "Cerro Negro Nicaragua" },
-        { "time": "Afternoon", "name": "Hike El Hoyo", "image": "hoyo", "text": "The operator calls it challenging: uphill in the heat, carrying overnight gear and a lot of water. Not a stroll to a serviced campsite.", "status": "Proposed", "map": "Volcán El Hoyo Nicaragua" },
-        { "time": "Sunset", "name": "Camp on the mountain", "image": "campsite", "text": "Sunset, dinner from the guides, a supplied tent. No hostel to pay for tonight.", "status": "Proposed" }
+      id: 'mon', day: 'Monday', date: '14 December', short: '14', label: 'Cerro Negro',
+      subtitle: 'Volcano boarding with the group, then a slow evening in León.',
+      travel: 'The tour provides the transport. It’s half a day, so the rest of Monday stays open. Don’t book a second excursion on top.',
+      stops: [
+        {time: 'Morning', name: 'Breakfast and pickup', text: 'Ask which tour company the group has booked and join that one. Don’t double-book. Listings show starts at 07:00, 08:00, 12:30 and 14:00, so the departure time depends on what the group picked.', status: 'To confirm', map: 'León Nicaragua'},
+        {time: 'Late morning–afternoon', name: 'Cerro Negro boarding', image: 'boarding', text: 'A safety briefing and gear, a hike up the black volcanic cone (roughly one to two hours, with the board on your back), then a slide down on a purpose-built board. About four to six hours in all.', status: 'To confirm', map: 'Cerro Negro Nicaragua', price: 'Listings $40–84; park fee reported $5–10, sometimes included'},
+        {time: 'Afternoon', name: 'Back in León, food and a rest', image: 'leonmural', text: 'Shower, eat, and rest your legs. Leave the rest of the afternoon open.', status: 'Flexible', map: 'Parque Central León Nicaragua'},
+        {time: 'Evening', name: 'Social hostel and local bars', image: 'tona', text: 'A Toña at a hostel bar or a place the group likes, and dinner. I found no dated event listing for Monday, so ask at the hostel.', status: 'Flexible'}
       ],
-      "breathing": "The minimum is three people on the direct operator’s page. You can join an existing group; confirm the departure rather than assuming friends will come."
+      breathing: 'The old El Hoyo overnight is out of the plan. If boarding finishes early, the afternoon belongs to León.'
     },
     {
-      "id": "tue", "day": "Tuesday", "date": "15 December", "short": "15", "label": "Lake & León",
-      "subtitle": "Sunrise, down to Lake Asososca, back to León for a shower and a relaxed night.",
-      "travel": "The published return is around midday. Keep the afternoon open for delays, heat and tired legs.",
-      "stops": [
-        { "time": "Dawn", "name": "Sunrise from camp", "image": "view", "text": "Breakfast is one of the included meals.", "status": "Proposed" },
-        { "time": "Morning", "name": "Swim in Lake Asososca", "image": "asososca", "text": "Down off the mountain to the crater lake, conditions and the guides allowing.", "status": "Proposed", "map": "Laguna de Asososca León Nicaragua" },
-        { "time": "Afternoon", "name": "Back to León", "text": "Collect the bag, check into the second León bed, shower, laundry if needed.", "status": "To book", "map": "Parque Central León Nicaragua", "price": "In the León beds allowance" },
-        { "time": "Evening", "name": "An easy night with the group", "image": "viaviaband", "text": "Dinner (on your food allowance) and a bar or gig that’s actually on, found on the day. ViaVia has live bands some nights; check what’s on rather than counting on it. No pub crawl required.", "status": "Flexible" }
+      id: 'tue', day: 'Tuesday', date: '15 December', short: '15', label: 'To Ometepe',
+      subtitle: 'The long travel day: León to the lake, a ferry across, and a bed on the island by late afternoon.',
+      travel: 'León → San Jorge ferry terminal 3½–5 hours by road, the ferry about 70 minutes, then roughly 45 minutes by taxi to Santa Cruz. Sources disagree on the last ferry (17:30 to 18:00), so aim to be at the pier by 15:00 at the latest. One shuttle traveller paid $35 each for the direct run. Book a seat the day before, and ask for the ferry time.',
+      stops: [
+        {time: '06:30–07:00', name: 'Breakfast and checkout', text: 'Be packed the night before.', status: 'Flexible'},
+        {time: '07:00–08:00', name: 'Shuttle León → San Jorge', text: 'A direct shuttle or a shared group transfer beats three bus connections. One operator lists a collectivo leaving León at 9:00, which would arrive around 13:00. A seven or eight o’clock start is better.', status: 'To book', map: 'San Jorge ferry terminal Rivas Nicaragua', price: '$35 a seat reported, private costs more'},
+        {time: '12:00–13:00', name: 'San Jorge, tickets, wait', text: 'Buy the ferry ticket at the pier. Fares were C$35–70, about $1–2. Ferries run roughly every 30 to 60 minutes, but timetables vary by operator and weather.', status: 'To confirm', map: 'San Jorge ferry terminal Rivas Nicaragua', url: 'https://ometepeislandinfo.com/Ferry-Schedule', link: 'Ferry timetable', price: 'About $1–2'},
+        {time: 'Early afternoon', name: 'The ferry to Moyogalpa', image: 'ferry', text: 'About an hour across the lake, with Concepción volcano ahead. Sit on deck.', status: 'To confirm', map: 'Moyogalpa Ometepe Nicaragua'},
+        {time: '14:00–16:00', name: 'Taxi to Santa Cruz, check in', text: 'About 45 minutes across the island. Santa Cruz or Balgüe puts you close to Wednesday’s party and the social hostels. Don’t stay near the ferry just because it’s convenient.', status: 'To book', map: 'Santa Cruz Ometepe Nicaragua', price: 'Taxi about $8–25 for the car'},
+        {time: 'Late afternoon', name: 'Sunset and a swim', image: 'sunset', text: 'Settle in, find the pool or the lakeshore and a good sunset spot. No strenuous hike on arrival day.', status: 'Flexible'},
+        {time: 'Evening', name: 'Hostel dinner and drinks', text: 'Eat where you’re staying and meet people before the big day.', status: 'Flexible'}
       ],
-      "breathing": "If your legs are gone, this is a dinner-and-bed night. Nobody needs you out."
+      breathing: 'This is the day to protect. If you’re running late, skip León sightseeing in the morning, not the ferry.'
     },
     {
-      "id": "wed", "day": "Wednesday", "date": "16 December", "short": "16", "label": "Friends, then the coast",
-      "subtitle": "The morning with friends in León, then out to Mano a Mano in the afternoon.",
-      "travel": "Leave around 14:00–15:00, adjusted to Mano’s check-in and reception hours. Allow about an hour as a planning slot. A private car is about $20–25 for the vehicle.",
-      "stops": [
-        { "time": "Morning", "name": "Coffee with the group", "image": "leonmural", "text": "Pan & Paz is one possible stop. Stay with your friends through lunch if their plans line up.", "status": "Flexible", "map": "Pan y Paz León Nicaragua", "url": "https://www.panypaz.com/", "link": "Pan & Paz" },
-        { "time": "14:00–15:00", "name": "Car to Las Peñitas", "text": "Leontrekkers lists $20 and Fun ’N’ Sun $25 for the whole car.", "status": "To book", "map": "Mano a Mano Eco Hostal Las Peñitas", "url": "https://www.funnsuntravels.com/transport/", "link": "Fun ’N’ Sun tariffs", "price": "$20–25 published, whole vehicle" },
-        { "time": "Late afternoon", "name": "Check in at Mano a Mano", "image": "manoCommunal", "text": "Dorm availability was seen on the live calendar; nothing is held. Have a look round, walk the beach.", "status": "Observed, unbooked", "url": "https://www.beds24.com/book-manoamano", "link": "Mano booking calendar", "price": "$30–40 allowance for both nights" },
-        { "time": "Evening", "name": "See how the place feels", "text": "Eat, then stay around the bar or head out with people you meet. No big night to manufacture.", "status": "Flexible" }
+      id: 'wed', day: 'Wednesday', date: '16 December', short: '16', label: 'Wet Wednesday',
+      subtitle: 'One nature morning on Ometepe, then the pool party at Raindance from 3pm.',
+      travel: 'Choose one big morning activity, not three. A full volcano summit, a waterfall hike, kayaking and the party together will wreck the day. If you hire mopeds, check the licence and insurance conditions first, and never ride after drinking.',
+      stops: [
+        {time: '07:30', name: 'Breakfast', text: 'An early, easy breakfast.', status: 'Flexible'},
+        {time: '08:00–12:30', name: 'Río Istián kayaking (leading choice)', image: 'omeview', text: 'Paddle the wetland channels between the two volcanoes. Birds and herons, and monkeys with luck. The one listing I found is two hours, a private trip meeting at Caiman’s Tours in Altagracia. Waterfall and kayak combined is a nine-hour day, which collides with the party.', status: 'To choose', map: 'Altagracia Ometepe Nicaragua', price: '$33 for two hours, listing'},
+        {time: '12:30–14:00', name: 'Lunch, shower, rest', text: 'Back at the hostel before the party.', status: 'Flexible'},
+        {time: '15:00', name: 'Wet Wednesday at Raindance', image: 'lake', text: 'A weekly outdoor pool party for backpackers, with DJs, games and a fire show. Hostel guests get in free; advance and door prices are listed on the hostel’s event page. It runs until the bar closes at 1am.', status: 'To confirm', map: 'Raindance Hostel Santa Cruz Ometepe Nicaragua', url: 'https://www.raindancehostel.com/wet-wednesday-ometepe', link: 'Wet Wednesday page', price: 'Free for guests; $12.99 advance; $12.50–15 at the door'},
+        {time: '19:40', name: 'The fire performance', text: 'The hostel’s listed main event. One review gives 8pm, so go a little early.', status: 'To confirm'},
+        {time: 'Until 1am', name: 'Music and dancing', text: 'Plan your way back before you start drinking. Sleeping at Raindance makes that easy.', status: 'Flexible'}
       ],
-      "breathing": "Your own two nights start here. If friends change plans, the coast still works on its own."
+      breathing: 'The party is the day’s anchor. If the morning runs long, cut the activity, not the afternoon.'
     },
     {
-      "id": "thu", "day": "Thursday", "date": "17 December", "short": "17", "label": "A whole coastal day",
-      "subtitle": "Sea air, a book, people to talk to. A boat into the mangroves if you fancy it.",
-      "travel": "No transfer today. Everything is on foot along the beach.",
-      "stops": [
-        { "time": "Morning", "name": "Breakfast, the beach, nothing much", "image": "breakfast", "text": "Read, walk, swim where the locals swim. Leave real free time.", "status": "Flexible", "map": "Las Peñitas Beach Nicaragua" },
-        { "time": "Late morning", "name": "Juan Venado mangroves", "image": "venadosunrise", "text": "Ask at Mano about a guided boat into the reserve behind the beach. Operator, launch point, group size and tide all matter.", "status": "Optional", "map": "Reserva Natural Isla Juan Venado Nicaragua", "price": "$30–60 extra, unquoted" },
-        { "time": "Afternoon", "name": "Surf, if you choose to", "text": "A board or a lesson needs its own quote. Not booked, not in the budget.", "status": "Optional" },
-        { "time": "Sunset", "name": "Sunset, food, a flexible night", "image": "penitassunset", "text": "The hostel gives you a chance of company. It can’t promise a busy night or a crowd you’ll click with.", "status": "Flexible" }
+      id: 'thu', day: 'Thursday', date: '17 December', short: '17', label: 'To Granada',
+      subtitle: 'Back across the lake to Granada for a last night on your own. The group leaves today.',
+      travel: 'Don’t book the earliest ferry after Wet Wednesday. Taxi to Moyogalpa about 45 minutes, ferry about 70 minutes, then a shuttle or taxi from San Jorge to Granada. The total is three to four and a half hours. The group goes separate ways today.',
+      stops: [
+        {time: 'Morning', name: 'Breakfast, recover, check out', text: 'Slow start. Say your goodbyes.', status: 'Flexible'},
+        {time: 'Late morning', name: 'Taxi to Moyogalpa', text: 'Allow 45 minutes. Buy a ferry ticket at the pier.', status: 'To book', map: 'Moyogalpa Ometepe Nicaragua'},
+        {time: 'Midday', name: 'Ferry back to San Jorge', image: 'ferry', text: 'About 70 minutes. Check the ferry timetable the day before.', status: 'To confirm', map: 'San Jorge ferry terminal Rivas Nicaragua', url: 'https://ometepeislandinfo.com/Ferry-Schedule', link: 'Ferry timetable'},
+        {time: 'Early afternoon', name: 'San Jorge → Granada', text: 'A shared shuttle or a taxi. One guide says it can be done for under $5 by local transport, but it’s slower and needs bargaining. A shared transfer is listed at roughly $25–30.', status: 'To book', map: 'Granada Nicaragua', price: 'About $5–30'},
+        {time: '15:00–16:00', name: 'Check in, Granada', text: 'A central, social hostel, or a private room if the price is right.', status: 'To book', map: 'Parque Central Granada Nicaragua'},
+        {time: 'Late afternoon', name: 'Explore colonial Granada', image: 'calzada_day', text: 'Parque Central and the cathedral, La Calzada, La Merced’s bell tower for the view, the lakeshore for sunset.', status: 'Flexible', map: 'Parque Central Granada Nicaragua'},
+        {time: 'Evening', name: 'La Calzada and a social hostel', image: 'calzada', text: 'Eat and drink on La Calzada. Hostal Azul lists free salsa lessons on Thursdays at 5pm, though the listing’s dates are inconsistent, so ask first. De Boca en Boca lists live music, with no nights given. I found no confirmed event for this exact Thursday.', status: 'Flexible', map: 'La Calzada Granada Nicaragua'}
       ],
-      "breathing": "Sleep here again. There’s no Thursday transfer back to León."
+      breathing: 'A good last evening is a walk, a meal and an easy drink. You’re up for the airport tomorrow.'
     },
     {
-      "id": "fri", "day": "Friday", "date": "18 December", "short": "18", "label": "Straight to the airport",
-      "subtitle": "Pickup around 09:00, at Managua by about noon, fly at 15:40.",
-      "travel": "Proposed: a direct private car from the coast. $100–130 is an allowance; no direct quote yet. A cheaper version is a taxi to León and a shared $18 seat at 09:30, but it needs four passengers and adds a connection.",
-      "stops": [
-        { "time": "~09:00", "name": "Direct car to the airport", "text": "Pickup time to be fixed when the transfer is quoted. No boat trip or detour this morning.", "status": "To quote", "map": "Augusto C. Sandino International Airport Managua", "url": "https://nicaraguataxi.com/rates", "link": "Reference tariffs", "price": "$100–130 allowance, whole vehicle" },
-        { "time": "~Noon", "name": "At Managua airport", "text": "Leaves headroom for the road and check-in.", "status": "Proposed" },
-        { "time": "15:40", "name": "Fly to San Salvador", "text": "Then the 18:25 connection, landing at JFK at 00:10 on Saturday. Recheck the airline itinerary before fixing pickups.", "status": "Booked" }
+      id: 'fri', day: 'Friday', date: '18 December', short: '18', label: 'Granada & home',
+      subtitle: 'A short morning in Granada, then the airport. Flight at 15:40.',
+      travel: 'Granada to the airport is about 75 minutes by shared shuttle (some sources say less). Leave by 10:30–11:00 and be at the airport around noon. The transfer is the priority; don’t add a boat trip or a distant volcano.',
+      stops: [
+        {time: '07:30–08:00', name: 'Breakfast', text: 'Eat before you pack.', status: 'Flexible'},
+        {time: '08:00–10:00', name: 'A short walk in Granada', image: 'merced', text: 'The market, the streets by the lake, or a coffee on the plaza. Las Isletas boat trips are tempting but only worth it if an early boat is certain.', status: 'Flexible', map: 'Parque Central Granada Nicaragua'},
+        {time: '10:00–10:30', name: 'Collect bags', text: 'Check out and be ready.', status: 'Flexible'},
+        {time: '10:30–11:00', name: 'Shuttle to Managua airport', text: 'A shared shuttle is listed from $22.50 and a private taxi about $65, about 75 minutes. Book the night before.', status: 'To book', map: 'Augusto C. Sandino International Airport Managua', url: 'https://espino.rezdy.com/607200/airport-shuttle-from-granada-to-managua-mga', link: 'Granada → airport shuttle', price: 'From $22.50 shared; about $65 private'},
+        {time: '~Noon', name: 'At Managua airport', text: 'Leaves a long buffer for check-in and security.', status: 'Proposed'},
+        {time: '15:40', name: 'Fly to San Salvador', text: 'Then the 18:25 connection, landing at JFK at 00:10 on Saturday. Recheck the airline itinerary before fixing pickups.', status: 'Booked'}
       ],
-      "breathing": "Spend the córdobas before the airport."
+      breathing: 'Spend your córdobas before the airport.'
     }
   ],
-  "budget": {
-    "lines": [
-      { "id": "leonBeds", "label": "León beds, Sun & Tue", "low": 30, "high": 50, "kind": "allowance", "note": "Two beds or your share. Property and room not chosen." },
-      { "id": "mano", "label": "Mano a Mano dorm, Wed & Thu", "low": 30, "high": 40, "kind": "observed", "note": "The live calendar showed $26 for one guest, two nights, before checkout. Allowance adds headroom; taxes unverified." },
-      { "id": "camp", "label": "Cerro Negro + El Hoyo + lake", "low": 115, "high": 115, "kind": "published", "note": "$95 package + $10 Cerro Negro + $10 El Hoyo. Date and group still to confirm." },
-      { "id": "arrive", "label": "Airport → León car, Sunday", "low": 80, "high": 80, "kind": "allowance", "share": { "capLow": 4, "capHigh": 4, "why": "Leontrekkers’ tariff covers up to four" }, "note": "Based on the published León–airport whole-vehicle rate. Confirm the airport-pickup direction." },
-      { "id": "coastCar", "label": "León → Las Peñitas car, Wed", "low": 20, "high": 25, "kind": "published", "share": { "capLow": 4, "capHigh": 3, "why": "$20 Leontrekkers up to four; $25 Fun ’N’ Sun up to three" }, "note": "Whole-vehicle tariffs from Leontrekkers and Fun ’N’ Sun." },
-      { "id": "depart", "label": "Coast → airport car, Friday", "low": 100, "high": 130, "kind": "allowance", "share": { "capLow": 4, "capHigh": 4, "why": "No quote yet; four is an assumption to confirm" }, "note": "No direct quote yet. Two published legs via León total about $100." },
-      { "id": "food", "label": "Meals, coffee, water", "low": 70, "high": 100, "kind": "allowance", "note": "Six days, minus the four camp meals." },
-      { "id": "drinks", "label": "Drinks and evening entry", "low": 40, "high": 70, "kind": "allowance", "note": "Personal spending, not a ticket price." },
-      { "id": "tax", "label": "Arrival tax", "low": 10, "high": 10, "kind": "official", "note": "GOV.UK. Cash. Departure tax is normally in the ticket." },
-      { "id": "buffer", "label": "Contingency", "low": 30, "high": 50, "kind": "allowance", "note": "Small extras, fees, bag storage, tips. Unspent if not needed." }
+  budget: {
+    lines: [
+      {id: 'leonBeds', label: 'León beds, Sun & Mon', low: 20, high: 35, kind: 'allowance', note: 'Two nights in a dorm, or your share. Nothing chosen yet.'},
+      {id: 'omeBeds', label: 'Ometepe beds, Tue & Wed', low: 26, high: 45, kind: 'allowance', note: 'Two nights near Santa Cruz or Balgüe. A listing showed about $12 at El Zopilote and $40 for two at El Pital; Raindance wasn’t priced. Raindance guests get into Wet Wednesday free.'},
+      {id: 'granadaBed', label: 'Granada bed, Thu', low: 10, high: 30, kind: 'allowance', note: 'A dorm, or a private room if the price is right. Not chosen.'},
+      {id: 'arrive', label: 'Airport → León car, Sunday', low: 80, high: 80, kind: 'allowance', share: {capLow: 4, capHigh: 4, why: 'An earlier León tariff covers up to four'}, note: 'The earlier check of León operators. A search today suggests private transfers may cost less, so get a quote.'},
+      {id: 'cerro', label: 'Cerro Negro boarding, Mon', low: 40, high: 75, kind: 'published', note: 'Listings run $40–84. Park fees $5–10 are included in some and not others. Use the group’s operator.'},
+      {id: 'shuttleSJ', label: 'León → San Jorge shuttle, Tue', low: 35, high: 35, kind: 'published', note: 'One traveller’s report of a direct shuttle, 3½ hours. Unquoted.'},
+      {id: 'ferry', label: 'Ferries, both ways', low: 2, high: 6, kind: 'published', note: 'C$35–70 each, about $1–2 a crossing.'},
+      {id: 'islandTaxi', label: 'Moyogalpa ↔ Santa Cruz taxis', low: 8, high: 25, kind: 'allowance', share: {capLow: 4, capHigh: 3, why: 'A taxi car holds three or four'}, note: 'About 45 minutes each way, shared or private. Taxis are often cash. Unquoted.'},
+      {id: 'nature', label: 'Wednesday morning activity', low: 33, high: 55, kind: 'published', note: 'Kayaking is listed at $33 for two hours. A guided waterfall hike costs more, with an entry fee on top. Not yet chosen.'},
+      {id: 'wet', label: 'Wet Wednesday entry', low: 0, high: 15, kind: 'published', note: 'Free for Raindance guests. Otherwise $12.99 in advance, $12.50 at the door before 5pm, $15 after, per the hostel’s page (not checked by me). One review says free before 6pm, so ask.'},
+      {id: 'toGranada', label: 'San Jorge → Granada, Thu', low: 5, high: 30, kind: 'allowance', note: 'Local transport can be under $5 but slow. A shared transfer is nearer $25–30.'},
+      {id: 'depart', label: 'Granada → airport, Fri', low: 23, high: 65, kind: 'published', share: {capLow: 1, capHigh: 4, why: 'A private taxi, about $65, takes up to four; the shared shuttle is a per-seat price'}, note: 'A shared shuttle from $22.50, or a private taxi about $65.'},
+      {id: 'food', label: 'Meals, coffee, water', low: 70, high: 110, kind: 'allowance', note: 'Six days. Hostel meals, markets and street food. Some dinners self-catered.'},
+      {id: 'drinks', label: 'Drinks and evening entry', low: 50, high: 90, kind: 'allowance', note: 'Wet Wednesday is the big one. Personal spending, not a ticket price.'},
+      {id: 'tax', label: 'Arrival tax', low: 10, high: 10, kind: 'official', note: 'Reported as $10 cash at arrival. The FCDO page I could read did not list it, so check. Departure tax is normally inside the ticket.'},
+      {id: 'buffer', label: 'Contingency', low: 30, high: 50, kind: 'allowance', note: 'For a missed ferry, a taxi surprise or a card that won’t work.'}
     ],
-    "privateCoast": { "replaces": "mano", "low": 80, "high": 140, "note": "A private room around Las Peñitas for both nights, $40–70 a night. Unquoted. Mano had no private room free for both nights when checked." },
-    "extras": [
-      { "label": "Juan Venado boat outing", "range": "$30–60 · £23–46", "note": "Unquoted. Ask Mano." },
-      { "label": "Surf board or lesson", "range": "Not priced", "note": "Only after you choose it and get a quote." },
-      { "label": "Departure tax, if not in the ticket", "range": "$35 · £27", "note": "Check the ticket before adding it." },
-      { "label": "Private rooms in León instead", "range": "+$30–50 · £23–38", "note": "Pending a quote." }
+    extras: [
+      {label: 'Moped or scooter hire', range: 'Not priced', note: 'Only if licence and insurance conditions are met. Listings show deposits around $100 on a card. Check before you commit.'},
+      {label: 'Las Isletas boat, Granada', range: 'Not priced', note: 'Only with a certain early departure. Skip if there’s doubt.'},
+      {label: 'Departure tax, if not in the ticket', range: '$35–42', note: 'UK sources say $35 and is normally in the airfare; the US State Department lists $42. Check the ticket.'},
+      {label: 'Private rooms instead of dorms', range: '+$30–60 across the trip', note: 'Unquoted.'}
     ],
-    "savings": [
-      "Share the airport car only if friends actually travel with you. Four people under a four-person tariff makes $80 into $20 each.",
-      "Sunday shared shuttle: $25 seat at around 13:00, so a long wait after landing. Saves about £42. Check it runs on Sundays.",
-      "Friday taxi to León plus Fun ’N’ Sun’s $18 shared seat at 09:30 (minimum four). Roughly $38–43 all in, saving £44–70, but it adds a connection.",
-      "Camping without boarding: $75 + $10 El Hoyo fee = $85, saving $30. Don’t buy a separate boarding day as well."
+    savings: [
+      'Share the Sunday car with friends only if they truly travel with you. Four people under a four-person tariff makes $80 into $20.',
+      'Stay at Raindance on Tuesday and Wednesday and Wet Wednesday is free, which can cover a good part of a night’s cost.',
+      'Local buses and the ferry cost far less than shuttles, but they are slow and need bargaining. Tuesday is the wrong day for that.',
+      'Skip the guide on the waterfall only if the group is walking together and the trail is clear. Ask the hostel first.'
     ]
   },
-  "camping": {
-    "price": "$95 published + $10 Cerro Negro fee + $10 El Hoyo fee",
-    "included": ["Transport from León", "Guide", "Tent", "Sleeping mat", "Sleeping bag", "Backpack", "Four meals"],
-    "bring": ["7–8 litres of water (ask which)", "Walking shoes", "A warm layer", "Sun protection", "Head torch", "Swimwear", "Repellent", "Toiletries", "Charging essentials", "Cash for the park fees"],
-    "confirm": ["Monday 14 runs (minimum three people)", "Final price and whether fees are included", "Which meals: Monday breakfast and Tuesday dinner are on you", "Bag storage in León, and if it costs extra", "Whether Hola Hola’s $12 upfront payment is a deposit off the $95 or extra"]
-  },
-  "alternatives": [
-    { "id": "private", "image": "manoShared", "title": "A private room on the coast", "tag": "Swap for the Mano dorm", "text": "Mano’s calendar had no private room for both nights. A private room somewhere around Las Peñitas, same Wednesday and Thursday, is budgeted at $80–140 for two nights. Ground total becomes $575–770, about £439–588. First check Mano for cancellations; otherwise name a real nearby place with real availability before choosing it.", "note": "Unquoted. The photo is Mano’s courtyard, not a room you have." },
-    { "id": "noboard", "image": "view", "title": "Camping without boarding", "tag": "Saves $30", "text": "The El Hoyo + lake overnight on its own is $75 plus the $10 El Hoyo fee: $85 instead of $115. Skip Cerro Negro, keep the night on the mountain.", "url": "https://www.holaholatours.com/tours-1/el-hoyo-camping", "link": "Hola Hola: El Hoyo camping" },
-    { "id": "shared", "image": "routecoast", "title": "Shared transfers", "tag": "Only if they really run", "text": "Sunday: a $25 shared seat around 13:00 instead of the $80 car, after a long wait. Friday: a taxi to León and an $18 shared seat at 09:30 (minimum four) instead of the $100–130 car. Don’t count the saving until it’s confirmed.", "url": "https://www.roneeyshuttle.com/p_page.php?idc=19&idcd=9&idlang=EN&idp=NIC&idr=12", "link": "Roneey shuttle" },
-    { "id": "venado", "image": "venadosunrise", "title": "Juan Venado by boat", "tag": "Thursday, optional", "text": "A guided boat into the mangrove reserve behind the beach. $30–60 extra as an unquoted allowance. Ask Mano locally.", "map": "Reserva Natural Isla Juan Venado Nicaragua" },
-    { "id": "bigfoot", "image": "bigfoot", "title": "Bigfoot", "tag": "Optional evening or bed", "text": "A León party hostel with organised drinking games. Worth a look if the group’s there; not the centre of the trip, and not booked.", "url": "https://www.bigfoothostelleon.com/", "link": "Bigfoot León" },
-    { "id": "elsewhere", "image": "route", "title": "Granada, Ometepe, San Juan del Sur", "tag": "Not this time", "text": "All on the old plans. The flight home is Friday, so none of them fit without dropping the coast or the camp.", "note": "No extra nights or detours are priced." }
+  options: [
+    {id: 'kayak', image: 'omeview', title: 'Río Istián kayaking', tag: 'Leading choice · high interest',
+      fit: 'Wildlife, water and the two volcanoes from low down. Easy on legs, so it leaves you fresh for 3pm.',
+      cost: '$33 for a two-hour private trip (one listing, not a quote)', time: 'Two to four hours, plus the drive',
+      gives: 'No big view from the top, and the wetland channels are better in the morning.',
+      wild: 'Herons, tropical birds, and monkeys with luck.',
+      note: 'A combined waterfall, kayak and sunset day exists (nine hours, about $130), which would take you past the start of the party. Don’t book it. Altagracia is on the other side of Concepción from Santa Cruz, so ask about the transfer time.',
+      url: 'https://www.expedia.co.uk/things-to-do/private-kayaking-experience-in-ometepe.a4724840.activity-details', link: 'Kayak listing'},
+    {id: 'ramon', image: 'sanramon', title: 'San Ramón waterfall', tag: 'The waterfall hike',
+      fit: 'It’s the waterfall hike the group suggested: jungle, a big fall and the slopes of Maderas.',
+      cost: 'A guide, an entry fee and transport. A packaged hike was listed from $150, though a guide alone is far less', time: 'Half a day. Sources vary from 30–40 minutes up from the parking area to 1½–2½ hours each way',
+      gives: 'More effort, mud and heat, and the fall can be thin in the dry season (Wikivoyage says ask first).',
+      wild: 'Birds and, with luck, monkeys in the forest.',
+      note: 'Sources disagree on whether a guide is required. One says strongly recommended because trails fork and the rain changes things quickly. Ask your hostel.',
+      url: 'https://www.lonelyplanet.com/points-of-interest/cascada-san-ramon/1324501', link: 'Lonely Planet'},
+    {id: 'ojo', image: 'ojo', title: 'Ojo de Agua', tag: 'The easy swim',
+      fit: 'Spring-fed pools in the trees. It’s a recovery morning after boarding, with no climb.',
+      cost: 'An entry fee. Not checked', time: 'One to two hours',
+      gives: 'No wildlife trip, no summit and no big view.',
+      wild: 'Birds around the trees.',
+      note: 'Could be added after kayaking if the timing works. Nothing about hours has been checked.',
+      url: '', link: ''},
+    {id: 'summit', image: 'sunset', title: 'A full volcano hike', tag: 'Not recommended on Wednesday',
+      fit: 'The island’s defining hike, with Concepción or Maderas.',
+      cost: 'A guide, a fee, a very early start', time: 'Most of a day',
+      gives: 'It conflicts with a 3pm party start. You’d be wrecked for it.',
+      wild: 'Cloud forest on Maderas.',
+      note: 'Only if the group strongly prefers it over everything else and accepts the effect on the party. Use a reputable local guide.',
+      url: '', link: ''}
   ],
-  "bookings": [
-    { "id": "group", "kind": "book", "title": "Ask where the group is staying", "date": "First", "text": "And what’s already planned Sunday to Wednesday. Join their base if it suits you." },
-    { "id": "camp", "kind": "book", "title": "Volcano Day, Mon 14 departure", "date": "Second", "text": "Group minimum, final price with park fees, meals, bag storage.", "url": "https://www.volcanodaynicaragua.com/tours/el-hoyo/", "action": "Volcano Day", "cost": 115 },
-    { "id": "mano", "kind": "book", "title": "Mano a Mano, Wed 16 – Fri 18", "date": "Third", "text": "Dorm, or a genuinely available private room nearby. Check taxes and cancellation terms.", "url": "https://www.beds24.com/book-manoamano", "action": "Mano calendar", "cost": 40 },
-    { "id": "leon", "kind": "book", "title": "León beds, Sun 13 and Tue 15", "date": "Fourth", "text": "Somewhere that fits the group’s base. Ask if your bag can stay on Monday.", "url": "https://leon.viavia.world/home/hotel/", "action": "ViaVia León", "cost": 50 },
-    { "id": "friday", "kind": "book", "title": "Friday coast → airport quote", "date": "Fifth", "text": "A direct pickup that gets you to MGA around noon for 15:40.", "url": "https://nicaraguataxi.com/rates", "action": "Reference rates", "cost": 130 },
-    { "id": "sunday", "kind": "book", "title": "Sunday airport → León", "date": "Then", "text": "Private car vs the 13:00 shared seat. Link the pickup to the arrival flight.", "url": "https://www.leontrekkersnicaragua.com/transfers", "action": "Leontrekkers", "cost": 80 },
-    { "id": "dollars", "kind": "do", "title": "US dollars in small notes", "date": "In New York", "text": "$10 arrival tax, $20 park fees, and small notes for taxis and food." },
-    { "id": "ticket", "kind": "do", "title": "Check the ticket includes departure tax", "date": "Before 13 Dec", "text": "If not, add $35." },
-    { "id": "flights", "kind": "do", "title": "Recheck the Avianca itinerary", "date": "Before booking pickups", "text": "For schedule changes. Check in for the Avianca flight online early." },
-    { "id": "jabs", "kind": "do", "title": "Travel clinic", "date": "Soon", "text": "Usually hep A, typhoid and tetanus. Check fitfortravel." },
-    { "id": "insurance", "kind": "do", "title": "Insurance covers the hike and boarding", "date": "Before 13 Dec", "text": "Check what you already hold." },
-    { "id": "spray", "kind": "do", "title": "Repellent and suncream", "date": "Pack", "text": "Dengue mosquitoes bite in the day." }
+  stays: [
+    {id: 'raindance', image: 'lake', where: 'Ometepe · Santa Cruz', title: 'Raindance Hostel',
+      text: 'A lively backpacker hostel with a pool, a social bar and restaurant, a treehouse and Wet Wednesday on its own doorstep. Resident guests get into the party free, and you can stumble home.',
+      watch: 'Hostelworld and a review say it hosts the pool party every Wednesday; I couldn’t find 2026 ticket details. One review mentions a free Wednesday shuttle for the party, which suggests it’s not within walking distance of everywhere on the island.',
+      price: 'Not priced', url: 'https://www.raindancehostel.com/', link: 'Raindance'},
+    {id: 'zopilote', image: 'omeview', where: 'Ometepe · Balgüe', title: 'El Zopilote',
+      text: 'An eco-hostel in the jungle with permaculture, rustic rooms and a backpacker culture. Dorms, private rooms, camping and hammocks.',
+      watch: 'Quieter and more remote than the party hostels, and further from Wet Wednesday. Check how you’d get back afterwards.',
+      price: 'A listing showed about $12 a night', url: 'https://ometepezopilote.net/', link: 'El Zopilote'},
+    {id: 'pital', image: 'fields', where: 'Ometepe · Balgüe', title: 'El Pital',
+      text: 'A chocolate-focused eco-hostel near Balgüe, social and set in nature. Interesting to visit even if you stay elsewhere.',
+      watch: 'I found one aggregator listing only, with no dorm price.',
+      price: 'A listing showed about $40 for two people', url: '', link: ''},
+    {id: 'azul', image: 'calzada_day', where: 'Granada', title: 'Hostal Azul',
+      text: 'A social hostel at Calle Morazán 205, central and walkable. Its listing shows free salsa lessons on Thursdays at 5pm, and trivia, rum and movie nights on other days.',
+      watch: 'The listing’s “next event” dates are inconsistent, so ask whether the Thursday lesson still runs. Price and beds not checked.',
+      price: 'Not priced', url: 'https://www.hostelworld.com/hostels/p/274782/hostal-azul/', link: 'Hostelworld'},
+    {id: 'boca', image: 'calzada', where: 'Granada', title: 'De Boca en Boca',
+      text: 'A social hostel with a lively atmosphere in guest reviews, and live music in its listed amenities.',
+      watch: 'No nights are given for the music. Ask. Price and beds not checked.',
+      price: 'Not priced', url: 'https://www.hostelworld.com/hostels/p/268806/de-boca-en-boca/', link: 'Hostelworld'}
   ],
-  "sources": [
-    { "name": "Volcano Day: El Hoyo", "url": "https://www.volcanodaynicaragua.com/tours/el-hoyo/", "what": "Combo $95, gear and meals, days, minimum three" },
-    { "name": "Hola Hola: boarding, camping, lake", "url": "https://www.holaholatours.com/tours-1/boarding,-camping,-lake", "what": "Park fees $10 + $10, upfront payment wording" },
-    { "name": "Hola Hola: El Hoyo camping", "url": "https://www.holaholatours.com/tours-1/el-hoyo-camping", "what": "$75 camping without boarding" },
-    { "name": "Leontrekkers transfers", "url": "https://www.leontrekkersnicaragua.com/transfers", "what": "$80 León–airport, $20 León–Las Peñitas, up to four" },
-    { "name": "Fun ’N’ Sun transport", "url": "https://www.funnsuntravels.com/transport/", "what": "$75 airport, $25 Las Peñitas, $18 shared seat" },
-    { "name": "Roneey airport shuttle", "url": "https://www.roneeyshuttle.com/p_page.php?idc=19&idcd=9&idlang=EN&idp=NIC&idr=12", "what": "$25 shared seat, 13:00" },
-    { "name": "Nicaragua Taxi rates", "url": "https://nicaraguataxi.com/rates", "what": "Upper reference for airport and coast" },
-    { "name": "Mano a Mano calendar", "url": "https://www.beds24.com/book-manoamano", "what": "Dorm availability seen 22 Nov" },
-    { "name": "Mano a Mano: the hostel", "url": "https://www.manoamanoecohostel.com/the-hostel", "what": "Photos and room types" },
-    { "name": "ViaVia León", "url": "https://leon.viavia.world/home/hotel/", "what": "Trek meeting point, possible base" },
-    { "name": "Pan & Paz", "url": "https://www.panypaz.com/", "what": "Possible coffee stop" },
-    { "name": "GOV.UK entry requirements", "url": "https://www.gov.uk/foreign-travel-advice/nicaragua/entry-requirements", "what": "$10 arrival tax, $35 departure tax" },
-    { "name": "Wise USD/GBP, 22 Nov 2026", "url": "https://wise.com/gb/currency-converter/usd-to-gbp-rate/history/22-11-2026", "what": "Rate reference; sums use a fixed 0.764" }
+  alternatives: [
+    {id: 'penitas', image: 'penitasbeach', title: 'Las Peñitas on Sunday', tag: 'Optional Sunday afternoon',
+      text: 'A beach village 30–45 minutes from León, with surf lessons, beach bars and a Pacific sunset. You weren’t keen on the beach photos, so it’s only worth the drive if the sunset or the lesson makes it so. It would cost you half the day, and you’re coming off the overnight flight.',
+      note: 'Not priced, not booked.'},
+    {id: 'bigfoot', image: 'tona', title: 'A León party hostel', tag: 'Optional Sunday or Monday night',
+      text: 'León has hostels with organised drinking nights. They’re worth a look if the group is staying at one, but check the nights. Not the point of the trip, and I found no dated listing for either evening.',
+      url: 'https://www.bigfoothostelleon.com/', link: 'Bigfoot León'},
+    {id: 'summit2', image: 'sunset', title: 'Concepción or Maderas summit', tag: 'Only if the group insists',
+      text: 'A summit hike takes most of a day and may be physically demanding. It conflicts with the party. If the group wants it, do it on Tuesday only if you arrive early, which is unlikely, or skip it.'},
+    {id: 'isletas', image: 'isletas', title: 'Las Isletas boat trip', tag: 'Friday morning, only with a certain departure',
+      text: 'A short boat trip among the small islands off Granada. A nice way to see the lake, but it risks the flight if the boat is late. Skip it unless the early boat is certain.'}
   ],
-  "practical": [
-    { "head": "Entry", "text": "No visa on a British passport. $10 arrival tax in cash at Managua. Passport needs six months left. Have the return flight on your phone." },
-    { "head": "Money", "text": "Córdobas, roughly C$36–37 to the dollar. Dollars work in tourist places; change comes back in córdobas. Taxis and the coast are mostly cash." },
-    { "head": "Heat & the hike", "text": "León is hot, low to mid 30s. El Hoyo is a real uphill with overnight gear and 7–8 litres of water. Start hydrated." },
-    { "head": "The sea", "text": "Strong Pacific currents at Las Peñitas. Swim where the locals swim and ask first." },
-    { "head": "Keep it low key", "text": "No drone, no photos of police or the army, give protests a wide berth. Check the FCDO page the week before." }
+  bookings: [
+    {id: 'group', kind: 'do', title: 'Ask where the group is staying in León', date: 'First', text: 'And which tour company they’ve chosen for Monday. Join them rather than booking separately.'},
+    {id: 'insurance', kind: 'do', title: 'Insurance that covers it', date: 'Before you fly', text: 'Check for volcano boarding, kayaking, hiking on volcanoes and, if you’ll hire a moped, the vehicle and engine size. Cover for medical expenses and evacuation too.'},
+    {id: 'leon', kind: 'book', title: 'León beds, Sun 13 and Mon 14', date: 'This week', text: 'Near where the group is staying. Ask if your bag can stay on Tuesday morning.', url: 'https://leon.viavia.world/home/hotel/', action: 'ViaVia León', cost: 35},
+    {id: 'sunday', kind: 'book', title: 'Sunday airport → León', date: 'This week', text: 'A private car or shuttle, linked to your arrival flight. Ask for a quote. Share with anyone on the same arrival.', url: 'https://www.leontrekkersnicaragua.com/transfers', action: 'Leontrekkers', cost: 80},
+    {id: 'cerro', kind: 'book', title: 'Cerro Negro boarding, Mon 14', date: 'This week', text: 'The group’s operator, time and price. Ask about gear, transport and the park fee.', cost: 75},
+    {id: 'ometepe', kind: 'book', title: 'Ometepe beds, Tue 15 and Wed 16', date: 'This week', text: 'Raindance for the party, or El Zopilote or El Pital if the group wants nature. Ask where the group is staying first.', url: 'https://www.raindancehostel.com/', action: 'Raindance', cost: 45},
+    {id: 'tuesday', kind: 'book', title: 'Tuesday: León → San Jorge → Ometepe', date: 'By Mon 14', text: 'A shuttle seat, the ferry time and the Santa Cruz taxi. Ask your hostel on Sunday. Don’t arrive at the pier after about 15:00.', url: 'https://ometepeislandinfo.com/Ferry-Schedule', action: 'Ferry timetable', cost: 70},
+    {id: 'wet', kind: 'book', title: 'Wet Wednesday entry', date: 'Before Wed 16', text: 'Free if you sleep at Raindance. Otherwise buy in advance on the hostel’s page.', url: 'https://www.raindancehostel.com/wet-wednesday-ometepe', action: 'Wet Wednesday page', cost: 15},
+    {id: 'nature', kind: 'book', title: 'Wednesday morning activity', date: 'Decide on Mon, book Tue', text: 'Kayaking is the leading choice. A two-hour private trip was listed at $33. Check the start and the transfer from Santa Cruz.', url: 'https://www.expedia.co.uk/things-to-do/private-kayaking-experience-in-ometepe.a4724840.activity-details', action: 'Kayak listing', cost: 55},
+    {id: 'granada', kind: 'book', title: 'Granada bed, Thu 17', date: 'By Tue 15', text: 'Central and social. A private room could work if the price is right.', url: 'https://www.hostelworld.com/hostels/p/274782/hostal-azul/', action: 'Hostal Azul', cost: 30},
+    {id: 'thu', kind: 'book', title: 'Thursday: Ometepe → Granada', date: 'By Wed 16', text: 'A taxi to Moyogalpa, the ferry, and a shuttle or taxi to Granada. Don’t book an early ferry after the party.', cost: 55},
+    {id: 'friday', kind: 'book', title: 'Friday: Granada → airport', date: 'By Thu 17', text: 'A shared shuttle or a private taxi, leaving 10:30–11:00 for a 15:40 flight.', url: 'https://espino.rezdy.com/607200/airport-shuttle-from-granada-to-managua-mga', action: 'Granada shuttle', cost: 65},
+    {id: 'moped', kind: 'do', title: 'Moped licence and insurance check', date: 'Before Tue 15', text: 'Only if the group wants mopeds. Confirm the licence category, the rental insurance and your travel policy. Otherwise use taxis. Never ride after the party.'},
+    {id: 'cash', kind: 'do', title: 'Cash and cards', date: 'Before you fly', text: '$100 in cash is probably tight. Take small notes, and know where the ATMs are. Tell your bank you’re travelling.'},
+    {id: 'flight', kind: 'do', title: 'Confirm the return flight', date: 'Before Fri 18', text: 'Open the Avianca booking and check the Managua times and terminal. 15:40 is recorded, not freshly issued.'},
+    {id: 'vape', kind: 'do', title: 'Leave the vape at home', date: 'Before you pack', text: 'Nicaragua bans electronic cigarettes, including import and use. Customs can confiscate them.'}
+  ],
+  sources: [
+    {name: 'GOV.UK: Nicaragua entry requirements', url: 'https://www.gov.uk/foreign-travel-advice/nicaragua/entry-requirements', what: 'E-cigarette ban, six months’ passport validity, visa-free stay'},
+    {name: 'Ometepe ferry timetable', url: 'https://ometepeislandinfo.com/Ferry-Schedule', what: 'San Jorge–Moyogalpa; timetables vary, check at the pier'},
+    {name: 'Raindance: Wet Wednesday', url: 'https://www.raindancehostel.com/wet-wednesday-ometepe', what: 'Hours and prices from the hostel’s page (not read directly)'},
+    {name: 'Hostelworld: Raindance Hostel', url: 'https://www.hostelworld.com/hostels/p/323051/raindance-hostel/', what: 'Wednesday pool party confirmed, 2026 prices not'},
+    {name: 'Río Istián kayak listing', url: 'https://www.expedia.co.uk/things-to-do/private-kayaking-experience-in-ometepe.a4724840.activity-details', what: 'Two hours, $33, Caiman’s Tours, Altagracia'},
+    {name: 'San Ramón waterfall: Lonely Planet', url: 'https://www.lonelyplanet.com/points-of-interest/cascada-san-ramon/1324501', what: 'Trail and parking-area distances'},
+    {name: 'Granada → airport shuttle', url: 'https://espino.rezdy.com/607200/airport-shuttle-from-granada-to-managua-mga', what: 'From $22.50, about 75 minutes'},
+    {name: 'Welcome Pickups: airport → Granada', url: 'https://www.welcomepickups.com/managua/airport-to-granada/', what: 'Private transfer reference'},
+    {name: 'Hostal Azul: free salsa lessons', url: 'https://www.salsavida.com/event/nicaragua/granada-nicaragaua/free-salsa-lessons-at-hostal-azul/', what: 'Thursdays, 5pm, per the listing'},
+    {name: 'Leontrekkers transfers', url: 'https://www.leontrekkersnicaragua.com/transfers', what: '$80 León–airport, up to four (earlier check)'},
+    {name: 'Wise USD/GBP, 22 Nov 2026', url: 'https://wise.com/gb/currency-converter/usd-to-gbp-rate/history/22-11-2026', what: 'Rate reference; sums use a fixed 0.764'}
+  ],
+  practical: [
+    {head: 'Entry', text: 'No visa on a British passport for a short tourist stay (up to 90 days). Passport valid for six months after arrival. Have the return flight on your phone, since an onward flight can be asked for. A $10 arrival tax in cash is widely reported; the FCDO text I could read didn’t list it, so carry a $10 note.'},
+    {head: 'No vapes', text: 'Electronic cigarettes are banned in Nicaragua, with or without nicotine. You can’t bring, use or sell them, and customs can confiscate them. Leave yours at home.'},
+    {head: 'Money', text: 'Córdobas, about C$36–37 to the dollar. Dollars work in tourist places; change comes back in córdobas. $100 in cash is likely too little for ferries, taxis, shuttles, street food and some hostels. Carry small notes and know where the ATMs are, since they’re thin on Ometepe.'},
+    {head: 'Insurance', text: 'Check the policy for volcano boarding, kayaking, volcano hiking and, if you hire a moped, the vehicle and engine size. Medical, evacuation and liability cover too. Don’t assume it’s all included.'},
+    {head: 'Moped', text: 'Only with a licence for the vehicle’s category, rental insurance and a helmet. Listings ask for different categories for different bikes. If any of it isn’t sorted, take a taxi or an organised ride. Never ride after Wet Wednesday.'},
+    {head: 'Pack light', text: 'Quick-dry shorts, T-shirts, swimwear, walking shoes for volcanic gravel, a cap, sunglasses, high-SPF sunscreen, repellent, a water bottle, a dry bag or waterproof phone pouch, a power bank, document copies and a few basic first-aid bits. Light long trousers help against insects.'},
+    {head: 'Keep it low key', text: 'No drone, no photos of police or the army, give protests a wide berth. Check the FCDO page the week before you go.'}
   ]
 };

@@ -1,8 +1,7 @@
 /* Offline support for the Nicaragua zine.
    Code and pages: network first, so updates arrive whenever there's signal; the cached copy is used offline.
-   Photos: cache first. Photos hosted by operators load from their own sites and are kept only in this
-   phone's browser cache, never copied into the repository. */
-const SHELL = 'nic-shell-v2';
+   Photos: cache first, kept in this phone's browser cache for offline viewing.  */
+const SHELL = 'nic-shell-v3';
 const PHOTOS = 'nic-photos-v1';
 const SHELL_FILES = [
   './', 'index.html', 'list.html', 'data.js', 'story.js', 'route-geo.js', 'routemap.js', 'book.js', 'nic.css', 'manifest.webmanifest', 'assets/credits.json',

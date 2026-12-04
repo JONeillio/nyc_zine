@@ -21,20 +21,6 @@
   "height": 720
  },
  {
-  "id": "route",
-  "source": "https://github.com/JONeillio/nyc_zine",
-  "credit": "Drawn for this zine from approximate coordinates. Not a photograph, not to scale.",
-  "width": 1200,
-  "height": 800
- },
- {
-  "id": "routecoast",
-  "source": "https://github.com/JONeillio/nyc_zine",
-  "credit": "Drawn for this zine. Not a photograph, not to scale.",
-  "width": 1200,
-  "height": 800
- },
- {
   "id": "penitasbeach",
   "source": "https://www.flickr.com/photos/99385068@N00/52259041400",
   "credit": "SheepGuardingLlama on Flickr · CC BY-NC-SA 2.0",
@@ -49,30 +35,6 @@
   "title": "Sunset View at El Simple in Las Peñitas, Nicaragua",
   "width": 1024,
   "height": 683
- },
- {
-  "id": "fishhaul",
-  "source": "https://www.flickr.com/photos/99385068@N00/51903239150",
-  "credit": "SheepGuardingLlama on Flickr · CC BY-NC-SA 2.0",
-  "title": "Fish Haul in Las Peñitas, Nicaragua",
-  "width": 683,
-  "height": 1024
- },
- {
-  "id": "breakfast",
-  "source": "https://www.flickr.com/photos/99385068@N00/52258569508",
-  "credit": "SheepGuardingLlama on Flickr · CC BY-NC-SA 2.0",
-  "title": "Nica Breakfast at the Simple Beach Lodge, Las Peñitas, Nicaragua",
-  "width": 1024,
-  "height": 768
- },
- {
-  "id": "venadosunrise",
-  "source": "https://www.flickr.com/photos/99385068@N00/51816214011",
-  "credit": "SheepGuardingLlama on Flickr · CC BY-NC-SA 2.0",
-  "title": "Sunrise on the Estuary and Isla Juan Venado in Las Peñitas",
-  "width": 1024,
-  "height": 768
  },
  {
   "id": "viaviaband",
@@ -121,5 +83,111 @@
   "title": "Bar el Mirador and the wall painting",
   "width": 1024,
   "height": 712
+ },
+ {
+  "id": "calzada",
+  "source": "https://commons.wikimedia.org/wiki/File:Calzada_en_Granada_Nicaragua_2013-09-16_00-09.jpg",
+  "credit": "Wikimedia Commons · CC BY-SA 3.0",
+  "width": 960,
+  "height": 720
+ },
+ {
+  "id": "calzada_day",
+  "source": "https://commons.wikimedia.org/wiki/File:Calle_La_Calzada.jpg",
+  "credit": "Wikimedia Commons · CC BY-SA 4.0",
+  "width": 960,
+  "height": 720
+ },
+ {
+  "id": "cathedral",
+  "source": "https://commons.wikimedia.org/wiki/File:Catedral_de_Granada,_Nicaragua_2.jpg",
+  "credit": "Wikimedia Commons · CC BY 2.0",
+  "width": 960,
+  "height": 640
+ },
+ {
+  "id": "plaza",
+  "source": "https://commons.wikimedia.org/wiki/File:06.Plaza_de_la_Independencia_de_Granada.JPG",
+  "credit": "Wikimedia Commons · CC BY 3.0",
+  "width": 960,
+  "height": 696
+ },
+ {
+  "id": "merced",
+  "source": "https://commons.wikimedia.org/wiki/File:La_Merced_Church-Granada,_Nicaragua.jpg",
+  "credit": "Wikimedia Commons · CC BY 2.0",
+  "width": 960,
+  "height": 640
+ },
+ {
+  "id": "isletas",
+  "source": "https://commons.wikimedia.org/wiki/File:Nicaragua_-_Isletas_de_Granada_-_panoramio.jpg",
+  "credit": "Wikimedia Commons · CC BY 3.0",
+  "width": 960,
+  "height": 541
+ },
+ {
+  "id": "ferry",
+  "source": "https://commons.wikimedia.org/wiki/File:Harbour_Scene_with_Ometepe_Island-Concepcion_Volcano_-_San_Jorge_-_Near_Rivas_-_Nicaragua_(31750124675).jpg",
+  "credit": "Wikimedia Commons · CC BY-SA 2.0",
+  "width": 960,
+  "height": 720
+ },
+ {
+  "id": "lake",
+  "source": "https://commons.wikimedia.org/wiki/File:Ometepe_Island_as_seen_from_the_ferry.JPG",
+  "credit": "Wikimedia Commons · CC BY-SA 3.0",
+  "width": 960,
+  "height": 640
+ },
+ {
+  "id": "fields",
+  "source": "https://commons.wikimedia.org/wiki/File:Fields_with_Concepcion_Volcano_-_Near_Santo_Domingo_-_Ometepe_Island_-_Nicaragua_-_01_(31796975315).jpg",
+  "credit": "Wikimedia Commons · CC BY-SA 2.0",
+  "width": 960,
+  "height": 720
+ },
+ {
+  "id": "ojo",
+  "source": "https://commons.wikimedia.org/wiki/File:Ojo_de_Agua_Altagracia.jpg",
+  "credit": "Wikimedia Commons · CC BY 2.0",
+  "width": 960,
+  "height": 720
+ },
+ {
+  "id": "omeview",
+  "source": "https://commons.wikimedia.org/wiki/File:OmetepeView_06.jpg",
+  "credit": "Wikimedia Commons · CC BY-SA 3.0",
+  "width": 825,
+  "height": 1100
+ },
+ {
+  "id": "sunset",
+  "source": "https://commons.wikimedia.org/wiki/File:Nicaragua_Ometepe_Concepción_15.jpg",
+  "credit": "Wikimedia Commons · CC BY 3.0",
+  "width": 960,
+  "height": 720
+ },
+ {
+  "id": "street",
+  "source": "https://commons.wikimedia.org/wiki/File:Street_in_Granada,_Nicaragua_2.jpg",
+  "credit": "Wikimedia Commons · CC BY 2.0",
+  "width": 960,
+  "height": 719
+ },
+ {
+  "id": "mombacho",
+  "source": "https://commons.wikimedia.org/wiki/File:Mombacho_from_Granada.jpg",
+  "credit": "Wikimedia Commons · CC BY-SA 3.0",
+  "width": 960,
+  "height": 769
+ },
+ {
+  "id": "sanramon",
+  "source": "https://www.flickr.com/photos/111448695@N06/13281315853",
+  "credit": "maspangler on Flickr · CC BY 2.0",
+  "title": "Cascada San Ramon",
+  "width": 1024,
+  "height": 768
  }
 ]
