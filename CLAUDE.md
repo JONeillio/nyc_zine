@@ -2,6 +2,8 @@
 
 Static zines, one per trip (New York at the root, Nicaragua in `/nicaragua`), plus a newsstand landing page at `index.html`. Each trip's content lives in its `data.js`.
 
+Every page loads `assets/update.js`, which reloads the installed home-screen app when `version.json` changes. Bump `version.json` with every change that goes live.
+
 Read `profile.md` before suggesting any place. The repo is public, so keep personal details out of it: no names, flights or bookings in profile.md.
 
 ## Workflow: one stage at a time, in order

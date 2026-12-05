@@ -1,11 +1,11 @@
 /* Offline support for the Nicaragua zine.
    Code and pages: network first, so updates arrive whenever there's signal; the cached copy is used offline.
    Photos: cache first, kept in this phone's browser cache for offline viewing.  */
-const SHELL = 'nic-shell-v5';
+const SHELL = 'nic-shell-v6';
 const PHOTOS = 'nic-photos-v1';
 const SHELL_FILES = [
   './', 'index.html', 'list.html', 'map.html', 'places.js', 'data.js', 'story.js', 'route-geo.js', 'routemap.js', 'book.js', 'nic.css', 'manifest.webmanifest', 'assets/credits.json',
-  '../book.css', '../assets/fonts/union_gothic-variable.ttf', '../assets/vendor/page-flip.browser.js', '../assets/favicon.svg', '../assets/icon-192.png', '../assets/tripmap.js', '../assets/tripmap.css', '../assets/vendor/leaflet/leaflet.js', '../assets/vendor/leaflet/leaflet.css'
+  '../book.css', '../assets/fonts/union_gothic-variable.ttf', '../assets/vendor/page-flip.browser.js', '../assets/favicon.svg', '../assets/icon-192.png', '../assets/tripmap.js', '../assets/update.js', '../assets/tripmap.css', '../assets/vendor/leaflet/leaflet.js', '../assets/vendor/leaflet/leaflet.css'
 ];
 
 self.addEventListener('install', event => {
